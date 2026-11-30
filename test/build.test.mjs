@@ -137,6 +137,29 @@ test('guards', () => {
   assert.ok(!pausedBanner('2026-10-10T18:00:00Z', new Date('2026-10-12T00:00:00Z')));
 });
 
+test('close-share guard: 25% by default, --max-close-share overrides it for one run', () => {
+  const now = new Date('2026-10-10T20:00:00Z');
+  // a previous list where none of today's rows exist: every previous row counts as left
+  const prevRows = Array.from({ length: 15 }, (_, i) => ({ list_id: `old${i}`, employer: 'X', title: 'Intern', kind: 'internship', field: 'Other', locations: [], url: `https://example.com/old${i}`, first_seen: '2026-10-01' }));
+  const previous = { version: 1, generated_at: null, open: prevRows, closed: [], archive: [] };
+  const m = buildModel({ data: day1(), previous, opts: OPTS });
+  const base = checkGuards({ model: m, previous, now, opts: OPTS });
+  assert.ok(base.some((x) => /left the list \(limit 25%\)/.test(x)), 'default limit is 25%');
+  const relaxed = checkGuards({ model: m, previous, now, opts: { ...OPTS, maxCloseShare: 1 } });
+  assert.ok(!relaxed.some((x) => /left the list/.test(x)));
+
+  const dir = mkdtempSync(join(tmpdir(), 'close-'));
+  mkdirSync(join(dir, 'data'));
+  writeFileSync(join(dir, 'data', 'state.json'), JSON.stringify(previous));
+  const run = (extra) => spawnSync('node', [join(root, 'src/cli.mjs'), '--input', join(root, 'fixtures/feed_day1.json'), '--out', dir, '--now', '2026-10-10T20:00:00Z', '--min-jobs', '10', '--min-kind-jobs', '3', '--min-kind-employers', '3', '--grace-runs', '0', '--dry-run', ...extra], { encoding: 'utf8' });
+  const tripped = run([]);
+  assert.equal(tripped.status, 2);
+  assert.match(tripped.stderr, /left the list \(limit 25%\)/);
+  assert.equal(run(['--max-close-share', '100']).status, 0);
+  assert.equal(run(['--max-close-share', '150']).status, 1);
+  assert.equal(run(['--max-close-share', 'abc']).status, 1);
+});
+
 test('careers pages file: https only, verified date set, no duplicates', () => {
   const c = careers();
   assert.match(c.verified_on, /^\d{4}-\d{2}-\d{2}$/);

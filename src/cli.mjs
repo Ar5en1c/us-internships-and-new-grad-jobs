@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// node src/cli.mjs --input exports/feed.json [--out .] [--now ISO] [--dry-run] [--min-jobs N --min-employers N]
+// node src/cli.mjs --input exports/feed.json [--out .] [--now ISO] [--dry-run] [--min-jobs N --min-employers N] [--max-close-share PERCENT]
 // Exit codes: 0 written, 1 usage or schema error, 2 guard failed (nothing written), 3 paused banner only.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -47,6 +47,12 @@ if (a.minEmployers) opts.minEmployers = Number(a.minEmployers);
 opts.graceRuns = a.graceRuns !== undefined ? Number(a.graceRuns) : 1;
 if (a.minKindJobs) opts.minKindJobs = Number(a.minKindJobs);
 if (a.minKindEmployers) opts.minKindEmployers = Number(a.minKindEmployers);
+// One-off override for a catch-up run after a long gap (percent, 0 to 100). The default stays 25.
+if (a.maxCloseShare !== undefined) {
+  const pct = Number(a.maxCloseShare);
+  if (!Number.isFinite(pct) || pct < 0 || pct > 100) { console.error('--max-close-share needs a percent from 0 to 100'); process.exit(1); }
+  opts.maxCloseShare = pct / 100;
+}
 const blockPath = a.blocklist || join(out, 'data', 'blocklist.json');
 const blocklist = existsSync(blockPath) ? readJson(blockPath) : null;
 const robotsPath = a.robots || join(out, 'data', 'workday_robots.json');
