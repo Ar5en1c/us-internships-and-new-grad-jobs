@@ -2,7 +2,7 @@
 
 Each row is a posting on an employer's own job board that our job feed saw in the last 4 days, and each one links to the employer's own page. A role was open when we checked and may have closed since. If we do not know something, the cell is blank.
 
-Last run: 2026-12-21 15:40 UTC. 848 open roles at 172 employers.
+Last run: 2026-12-22 15:40 UTC. 838 open roles at 168 employers.
 
 Wrong or closed row? Open an issue, or email founder@youxai.app. We reply within 2 business days.
 
@@ -10,14 +10,18 @@ Maintained by [YouxAI](https://youxai.app/?utm_source=github&utm_medium=referral
 
 United States roles only for now. Dates are the day we first saw the role, in UTC.
 
-Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate) | [Left the list](#left-the-list-in-the-last-7-days) | [Careers pages](#large-employers-with-their-own-careers-sites)
+Jump to: [Internships (738)](#internships) | [New graduate (100)](#new-graduate) | [Left the list](#left-the-list-in-the-last-7-days) | [Careers pages](#large-employers-with-their-own-careers-sites)
 
 ## Internships
 
-### Software (175)
+### Software (172)
 
 | Employer | Role | Location | First seen | Apply |
 | --- | --- | --- | --- | --- |
+| Lucid Motors | AME Intern - Logistics Engineering | Phoenix, AZ | 2026-12-22 | [Apply](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) |
+| Centerfield | Software Engineer Intern (6-Month) | Los Angeles, California | 2026-12-21 | [Apply](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb) |
+| The New York Times | Program Operations Intern, Global Security | New York, NY | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005) |
+| RTX | Cyber/Electromagnetic Warfare Research Engineer - Summer 2027 Graduate Intern (Onsite) | CAMBRIDGE-BBN05 \~ 10 &amp; 50 Moulton St \~ MOULTON B5, MA | 2026-12-21 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN05--10--50-Moulton-St--MOULTON-B5/Cyber-Electromagnetic-Warfare-Research-Engineer---Summer-2027-Graduate-Intern--Onsite-_01892619) |
 | Forward Networks | UI Engineer Intern | Santa Clara | 2026-12-19 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) |
 | Clera | Product Engineer Intern, Mobile | United States | 2026-12-19 | [Apply](https://jobs.ashbyhq.com/Clera/75aac028-a5c2-4947-bf89-65da8818b96f) |
 | Copart | Software Engineer Intern | Dallas, TX - Headquarters | 2026-12-18 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397) |
@@ -93,7 +97,6 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Tactile Medical | Quality Engineer Intern | New Brighton, Minnesota | 2026-12-05 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4522789009) |
 | TerraPower | Probabilistic Risk Assessment (PRA) Engineer Intern | Bellevue, WA | 2026-12-05 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535620009) |
 | Starfish Space | Guidance, Navigation and Control (GNC) Engineering Intern | Tukwila, Washington | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/0ec96f1b-710f-4109-b08a-028defb755fe) |
-| Sonatype | Software Engineer Intern - 2027 Summer | Atlanta, GA - Hybrid | 2026-12-04 | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb) |
 | Starfish Space | Satellite Systems Engineering Intern | Tukwila, Washington | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/d91ac652-3fc0-4aa2-8ea2-0b92b7ef1a8d) |
 | Shield AI | June 2027 Co-Op - Component Engineer - 5955 | Seattle, WA | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/shield/0591cbb2-aa91-4421-8746-6074b0c7e5e7) |
 | Anduril | 2027 Optical Engineer Intern | Boulder, Colorado; Waltham, Massachusetts | 2026-12-02 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) |
@@ -110,6 +113,7 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | First Resonance | Software Engineering Intern, Platform (Summer 2027) | Los Angeles | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/first-resonance/0c88b508-432d-442d-aa5f-486e08aaf5a7) |
 | Illumio | Engineering Intern, Security Platforms | Sunnyvale, California - HQ | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/illumio/95bc7491-9b2f-493c-9297-e9cb36a63b45) |
 | First Resonance | Forward Deployed Engineering Intern (Summer 2027) | Los Angeles | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/first-resonance/465193ff-26d7-41d1-8202-2b4ecb22ad0a) |
+| RTX | Systems Engineering Co-op (Summer/Fall 2027) | CEDAR RAPIDS-121 \~ 350 Collins Rd NE \~ BLDG 121, IA | 2026-11-24 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Systems-Engineering-Co-op--Summer-Fall-2027-_01890127) |
 | Illumio | Engineering Intern, Architecture Platform | Sunnyvale, California - HQ | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293) |
 | Samsung | Software Development Engineer - Intern | 645 Clyde Avenue, Mountain View, CA | 2026-11-24 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018) |
 | Rocket Lab USA | Ground Systems Engineering Intern Spring 2027 | Middle River, MD | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8042094003) |
@@ -132,6 +136,7 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Pacific Fusion | Summer 2027 HPC/DevOps Engineering Intern | San Leandro, CA | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009) |
 | Skydio | Systems Engineering Intern | San Mateo, California | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a) |
 | Skydio | Middleware Software Engineer Intern - Summer 2027 | San Mateo, California | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03) |
+| Copart | Software Engineering Intern | Dallas, TX - Headquarters | 2026-11-19 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1) |
 | Deeplocal | Engineering Intern - Summer 2027 | Pittsburgh | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8395842) |
 | Reliable Robotics | Flight Test Integration Engineer Intern (Summer 2027) | Mountain View, CA | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/1d020651-71bb-4e47-baa6-2286dc780d96) |
 | Reliable Robotics | Supplier Engineering Intern (Summer 2027) | Mountain View, CA | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/bac27e34-c847-42f7-96d6-2bbd42df649c) |
@@ -150,6 +155,7 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Zoox | Systems &amp; Safety Engineering Intern \[Summer 2027\] | Foster City, CA | 2026-11-13 | [Apply](https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f) |
 | ARGONNE (EDU PUB) | Intern - Business Information Systems, Enterprise Software Solutions | Lemont, IL USA | 2026-11-13 | [Apply](https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Intern---Business-Information-Systems--Enterprise-Software-Solutions_423702) |
 | Riot Games | Anti-Cheat Engineering Intern (Masters/PhD) - Summer 2027 | Los Angeles | 2026-11-12 | [Apply](https://www.riotgames.com/en/work-with-us/job/8356789?gh_jid=8356789) |
+| Copart | AV Engineer Intern | US Tech Infra/Ops 729 | 2026-11-12 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/US-Tech-InfraOps-729/AV-Engineer-Intern_JR112638) |
 | Shield AI | Summer 2027 - Software Engineer Intern | San Diego, CA | 2026-11-11 | [Apply](https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a) |
 | Palantir | Software Engineer, Internship - Connectivity Platform and Product | Denver, CO; New York, NY | 2026-11-11 | [Apply](https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743) |
 | REGENT | Mass Properties Engineering Intern (Summer) | North Kingstown, Rhode Island | 2026-11-10 | [Apply](https://jobs.ashbyhq.com/REGENT/7c8fd767-dbac-41d8-a9f8-a364741d6c2a) |
@@ -168,7 +174,6 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Zoox | Software Engineer Intern, Software Platforms &amp; Product \[Summer 2027\] | Foster City, CA | 2026-11-06 | [Apply](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520) |
 | General Matter | Summer 2027 Internship - Field Engineer | Paducah, Kentucky | 2026-11-06 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5473803008) |
 | Match Group | Backend Engineer Intern | Palo Alto, California | 2026-11-06 | [Apply](https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3) |
-| BorgWarner Inc. | Software Test Intern | Auburn Hills - Michigan - USA | 2026-11-05 | [Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Software-Test-Intern_R2026-4385-1) |
 | Garda Capital Partners | Infrastructure Engineer Intern | Wayzata, Minnesota | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/gardacp/jobs/6239821004) |
 | ID.me | Summer Intern 2027 - Product Security Engineering Intern | Mountain View, CA | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/8076649003) |
 | Astera Labs | Signal Integrity Engineer Intern (Fall 2027) | San Jose, CA | 2026-11-02 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) |
@@ -180,24 +185,19 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Toyota Ventures | Human Interactive Driving Intern, Platform Research Systems Integration | Los Altos, CA | 2026-10-30 | [Apply](https://jobs.lever.co/tri/0e7063a7-7761-4843-bc28-bf7870fa44b3) |
 | Commonwealth Fusion Systems | Intern - Cryogenics Engineer - Spring 2027 | Devens, MA | 2026-10-30 | [Apply](https://jobs.lever.co/cfsenergy/12638cfd-8bad-40b5-88b4-1fe3b21aec8f) |
 | Commonwealth Fusion Systems | Intern - EHS Engineer - Spring or Summer 2027 | Devens, MA | 2026-10-30 | [Apply](https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea) |
-| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Applications, Infotainment &amp; Mobile (Summer 2027) | Palo Alto, California | 2026-10-29 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160) |
-| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Connected Systems (Summer 2027) | Palo Alto, California | 2026-10-29 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f) |
-| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Vehicle Controls (Summer 2027) | Palo Alto, California | 2026-10-29 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c) |
 | Mercor | Research Engineer, Intern - Benchmarking | San Francisco | 2026-10-29 | [Apply](https://jobs.ashbyhq.com/mercor/2b1a4fd9-300d-4ae9-b5c8-eacba99bf4ae) |
-| Rivian and Volkswagen Group Technologies | Electromechanical Design Engineering Intern (Summer 2027) | Palo Alto, California | 2026-10-29 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/e05c3bd0-caf9-45c0-98e4-c8944eaf5ac7) |
 | Skydio | PhD Autonomy Engineer Intern - Deep Learning / Computer Vision, 2027 | San Mateo, California | 2026-10-28 | [Apply](https://jobs.ashbyhq.com/skydio/f1a72f5b-6157-47c1-8de9-379a32c7419f) |
 | Skydio | Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ) | San Mateo, California | 2026-10-28 | [Apply](https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb) |
 | Skydio | PhD Autonomy Engineer Intern, 2027 | San Mateo, California | 2026-10-28 | [Apply](https://jobs.ashbyhq.com/skydio/fe26fdf8-15b2-44e6-8e43-ace13431453c) |
 | Skydio | Autonomy Engineer Intern, 2027 | San Mateo, California | 2026-10-28 | [Apply](https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b) |
-| Twitch | Undergrad Software Engineering Intern (Grad Year: Winter 2027) | San Francisco, CA | 2026-10-24 | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8886605002) |
-| Twitch | Undergrad Software Engineering Intern (Grad Year: Spring 2028) | San Francisco, CA | 2026-10-24 | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8886748002) |
-| Skydio | Frontend Software Engineer Intern | San Mateo, California | 2026-10-24 | [Apply](https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd) |
-| Palantir | Forward Deployed Software Engineer, Internship - Warp Speed | New York, NY | 2026-10-23 | [Apply](https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb) |
 
 ### Data and ML (115)
 
 | Employer | Role | Location | First seen | Apply |
 | --- | --- | --- | --- | --- |
+| Samsung | Sales Data Analyst Intern | Plano, TX | 2026-12-22 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815) |
+| Samsung | Logistics Analyst - Transportation Innovation Intern | 3 MacArthur Place, Santa Ana, CA | 2026-12-22 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/3-MacArthur-Place-Santa-Ana-CA-USA/Logistics-Analyst---Transportation-Innovation-Intern_R122866) |
+| Airbnb | Data Science Intern, Guest &amp; Host (PhD) | San Francisco, CA | 2026-12-21 | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
 | Kira Learning | AI Research Engineering Intern (Summer '27) | New York | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e) |
 | Tanium | AI Data Scientist Intern - Summer 2027 | Durham, NC (Hybrid); Emeryville, CA (Hybrid) | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8176472) |
 | Roblox | \[2027\] Analytics Data Product Intern | San Mateo, CA | 2026-12-18 | [Apply](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
@@ -220,20 +220,19 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | SambaNova Systems | AI Performance Engineer Intern | Austin, Texas; San Jose, California | 2026-12-17 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004) |
 | Toyota Ventures | Human-Centered AI Research Intern, Causal Reasoning Models (Summer 2027) | Los Altos, CA | 2026-12-17 | [Apply](https://jobs.lever.co/tri/be41a03c-460e-4ff7-b817-f012aa1c4b37) |
 | Planet Labs | Intern, Edge AI | San Francisco, CA | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458821) |
-| Waymo | 2027 Summer Intern, PhD, AI Foundations - Recipes | Mountain View, CA | 2026-12-16 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8306841) |
 | Waymo | 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer | Mountain View, California | 2026-12-16 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8458009) |
 | Silna Health | Applied AI Engineer Intern | New York City | 2026-12-16 | [Apply](https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f) |
+| Waymo | 2027 Summer Intern, MS/PhD, Machine Learning Engineer | Mountain View, California | 2026-12-16 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
 | Waymo | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | San Francisco, CA | 2026-12-16 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8304574) |
 | Mistral AI | Applied Scientist (Internship) | San Francisco | 2026-12-16 | [Apply](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e) |
 | Waymo | 2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model) | Mountain View, California | 2026-12-16 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8358262) |
-| Collaborative Robotics | AI Research Engineer Intern | Santa Clara | 2026-12-16 | [Apply](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27) |
+| Collaborative Robotics | AI Research Engineer Intern | Seattle | 2026-12-16 | [Apply](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27) |
 | Empire State Realty Trust | AI Intern | New York, New York | 2026-12-16 | [Apply](https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d) |
 | Instacart | Machine Learning Engineer, PhD Intern | Remote | 2026-12-16 | [Apply](https://instacart.careers/job/?gh_jid=8487902) |
 | Waymo | 2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency | Mountain View, CA | 2026-12-16 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8287385) |
 | Waymo | 2027 Summer Intern, PhD, Research Scientist | Mountain View, CA | 2026-12-16 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8337719) |
 | Instacart | Machine Learning PhD Intern, Economics | Remote | 2026-12-16 | [Apply](https://instacart.careers/job/?gh_jid=8487972) |
 | MongoDB | 2027 - AI and People Transformation Intern, NYC | New York City | 2026-12-16 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8462940) |
-| Waymo | 2027 Summer Intern, BS/MS, Machine Learning Engineer | Mountain View, California | 2026-12-16 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
 | Cartesian Systems | Applied ML/CS PhD Internship (3-6 months) | Cambridge, MA | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/cartesiansystems/jobs/4525981009) |
 | Waymo | 2027 Summer Intern, PhD, Machine Learning - Generative World Models &amp; Controllable Simulation | Mountain View, California | 2026-12-16 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8351210) |
 | ARGONNE (EDU PUB) | AI for Strategic Communications Intern | Lemont, IL USA | 2026-12-15 | [Apply](https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/AI-for-Strategic-Communications-Intern_423853) |
@@ -263,7 +262,6 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | GoFundMe | Data Science Intern, Masters or PHD Summer 2027 | San Francisco, CA | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488) |
 | Samsung Research America | 2027 Summer Intern, AI Wireless Research | Berkeley Heights, New Jersey | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002) |
 | GoFundMe | Machine Learning Engineer Intern, Summer 2027 | San Francisco, CA | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8438752) |
-| Sony | Research Intern on Generative and Protective AI for Content Creation | United States | 2026-12-03 | [Apply](https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/Remote---California/Research-Intern-on-Generative-and-Protective-AI-for-Content-Creation_JR-119975) |
 | Zoox | PhD Data Scientist Intern \[Summer 2027\] | Foster City, CA | 2026-12-02 | [Apply](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) |
 | Bandwidth | Data Platform Engineer Intern - Summer 2027 | Raleigh, NC | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8432223) |
 | Celonis | Summernaut Program - AI &amp; Management Consulting (Value Engineering) Summer Intern | New York, US, New York; Raleigh, US, North Carolina | 2026-11-29 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003) |
@@ -273,7 +271,6 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | ICONIQ Capital | 2027 AI Engineering Intern | New York, New York | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455) |
 | Lucid Motors | Sales Strategy, Planning &amp; Analytics Intern | Amsterdam, NH | 2026-11-27 | [Apply](https://lucidmotors.com/careers/search/5306856007?gh_jid=5306856007) |
 | Eulerity | Digital Marketing Intern - Technical AI &amp; Automation | New York, NY | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/eulerity/jobs/4732314006) |
-| OpenSesame | AI Product Builder Intern | Austin, Texas | 2026-11-26 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8313424?gh_jid=8313424) |
 | Scout AI | AI Engineer Intern - Fury Team (Summer 2027) | Sunnyvale, CA | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99) |
 | Zoox | Supply Chain AI Intern \[Summer 2027\] | Foster City, CA | 2026-11-26 | [Apply](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8) |
 | Samsung Research America | 2027 Spring/Summer PhD Intern, AI Research | Mountain View, CA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955762002) |
@@ -302,6 +299,7 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Zoox | Data Science Intern \[Summer 2027\] | Foster City, CA | 2026-11-09 | [Apply](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) |
 | Samsung | Business Intelligence &amp; Data Analytics Intern | 6625 Excellence Way, Plano, TX | 2026-11-07 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Business-Intelligence---Data-Analytics-Intern_R121949) |
 | Samsung | Samsung Care AI Data Analytic Intern | 6625 Excellence Way, Plano, TX | 2026-11-07 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Samsung-Care-AI-Data-Analytic-Intern_R121971-1) |
+| Copart | Strategic Analyst Intern | Dallas, TX - Headquarters | 2026-11-06 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern_JR104599-1) |
 | Duolingo | AI Research Intern (PhD) | New York, NY; Pittsburgh, PA | 2026-11-06 | [Apply](https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002) |
 | Match Group | Machine Learning Engineer Intern | Palo Alto, California | 2026-11-06 | [Apply](https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72) |
 | Toyota Ventures | Human-Centered AI Research Intern, Human Language Models | Los Altos, CA | 2026-11-06 | [Apply](https://jobs.lever.co/tri/d4184c04-b963-489a-9a0b-91bc57d6267e) |
@@ -310,14 +308,16 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Toyota Ventures | Automated Driving Advanced Development Intern, Machine Learning Research (Explainable AI) | Los Altos, CA | 2026-11-04 | [Apply](https://jobs.lever.co/tri/e7cc38d2-2b08-4349-b322-4d56cac9fb1b) |
 | Mercor | Research Engineer Intern - Environments, Data and Post-Training | San Francisco | 2026-11-03 | [Apply](https://jobs.ashbyhq.com/mercor/049bd532-6fb7-4ae6-85a1-788dd31a14ca) |
 | Hive Financial Systems | Analytics Internship 2027 | Atlanta, Georgia | 2026-10-30 | [Apply](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5277475007) |
-| Rivian and Volkswagen Group Technologies | Data Engineering Intern - AI &amp; Analytics (Summer 2027) | Palo Alto, California | 2026-10-29 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/7967cd44-5469-48b8-b69f-f036e4098464) |
 | ID.me | Summer Intern 2027 - Analytics Engineer Intern | Mountain View, CA | 2026-10-27 | [Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/8041991003) |
 | Athene (Athene Careers) | Operations Analyst Intern | West Des Moines, Iowa | 2026-10-27 | [Apply](https://athene.wd5.myworkdayjobs.com/athene_careers/job/West-Des-Moines-Iowa/Operations-Analyst-Intern_R255241) |
 
-### Hardware (67)
+### Hardware (65)
 
 | Employer | Role | Location | First seen | Apply |
 | --- | --- | --- | --- | --- |
+| Verkada | Hardware Engineer (Summer Co-Op 2027) | San Mateo, CA United States | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5331186007) |
+| GE Healthcare | Advanced Manufacturing Engineering Intern/Co-op | Florence SC USA | 2026-12-22 | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Florence-SC-USA/Advanced-Manufacturing-Engineering-Intern-Co-op_R4051481-1) |
+| RTX | Mechanical Engineering Intern (Summer 2027) | LARGO-382SS \~ 7887 Bryan Dairy Rd. \~ BLDG 100, FL | 2026-12-21 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-FL-LARGO-382SS--7887-Bryan-Dairy-Rd--BLDG-100/Mechanical-Engineering-Intern--Summer-2027-_01892821) |
 | Verkada | Product Design Mechanical Engineer (Summer Co-op) | San Mateo, CA United States | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5326620007) |
 | Planet Labs | Intern, Electrical Engineer | San Francisco, CA | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) |
 | Apex | Software Engineering (FPGA) Internship (Summer 2027) | Los Angeles | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064) |
@@ -355,7 +355,6 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Lightmatter | Packaging Thermal and Mechanical Analysis Internship - Summer 2027 | Mountain View, CA | 2026-11-22 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473871008?gh_jid=5473871008) |
 | REGENT | Manufacturing Engineering Intern | North Kingstown, Rhode Island | 2026-11-21 | [Apply](https://jobs.ashbyhq.com/REGENT/6e880bc1-e111-47ce-962e-8253767a58e7) |
 | Pacific Fusion | Summer 2027 Nuclear Diagnostics Mechanical Engineering Internship | San Leandro, CA | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4505884009) |
-| Tencent | Mechanical Engineering Intern | US-Washington-Bellevue | 2026-11-20 | [Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/Mechanical-Engineering-Intern_R108380-1) |
 | Shield AI | Electrical Engineering - 2027 January Co-Op | San Diego, CA | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/shield/7c6f4d6d-fac0-4d71-9d4e-7581db11dc33) |
 | Skydio | Hardware In Loop (HIL) Software Engineer Intern - Winter 2027 | San Mateo, California | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded) |
 | Shield AI | Summer 2027 - Advanced Manufacturing Engineering Intern | Dallas, TX | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/shield/043c739e-ff80-4faa-b2be-5d1e96768dfa) |
@@ -376,20 +375,17 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Zoox | Hardware Engineer Intern, Vehicle Systems \[Summer 2027\] | Foster City, CA | 2026-11-06 | [Apply](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) |
 | Zoox | Hardware Engineer Intern, Vehicle Development \[Summer 2027\] | Foster City, CA | 2026-11-06 | [Apply](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62) |
 | Zoox | Hardware Engineer Intern, Manufacturing Operations \[Summer 2027\] | Foster City, CA | 2026-11-06 | [Apply](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded) |
-| BorgWarner Inc. | Manufacturing Execution System Intern | Hendersonville - North Carolina - USA | 2026-11-05 | [Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Hendersonville---North-Carolina---USA/Manufacturing-Execution-System-Intern_R2026-4400) |
 | Figure AI | Integration &amp; Test - Mechanical Engineering Intern \[Winter 2027\] | San Jose, CA | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4726631006) |
-| Astera Labs | Mechanical Solutions Architect Intern | Seattle, WA | 2026-11-02 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746898005) |
-| DoorDash | Mechanical Engineering, Intern - Labs (Summer 2027) | Oakland, CA | 2026-11-01 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8313401) |
 | Parallel Systems | Software Engineering Intern (Embedded, Backend, Fullstack) | Los Angeles, CA | 2026-11-01 | [Apply](https://boards.greenhouse.io/parallel/jobs/5275690007?gh_jid=5275690007) |
 | Arc | Manufacturing Engineering Intern | Torrance, CA | 2026-10-29 | [Apply](https://job-boards.greenhouse.io/arcboatcompany/jobs/5466630008) |
-| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Embedded Platforms (Summer 2027) | Palo Alto, California | 2026-10-29 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048) |
 | Skydio | Manufacturing Intern - Summer 2027 | Hayward, California | 2026-10-28 | [Apply](https://jobs.ashbyhq.com/skydio/8f4f62b0-a2ea-498d-b78f-6f661b724a3c) |
 | Path Robotics | Manufacturing Design Engineering Internship - Spring 2027 | Columbus, Ohio | 2026-10-25 | [Apply](https://boards.greenhouse.io/pathrobotics/jobs/8911569002?gh_jid=8911569002) |
 
-### Product (41)
+### Product (42)
 
 | Employer | Role | Location | First seen | Apply |
 | --- | --- | --- | --- | --- |
+| Oscar Health | Product Design Intern | New York, New York | 2026-12-21 | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8484120) |
 | Rubrik | Product Management Strategy Intern (MBA), Summer 2027 | Palo Alto, CA | 2026-12-18 | [Apply](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) |
 | Eulerity | AI-First Product Manager Intern | New York, New York | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/eulerity/jobs/4737530006) |
 | Rubrik | Product Management Operations Intern (MBA), Summer 2027 | Palo Alto, CA | 2026-12-18 | [Apply](https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451) |
@@ -432,7 +428,7 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Parallel Systems | Product Management Intern | Los Angeles, CA | 2026-11-01 | [Apply](https://boards.greenhouse.io/parallel/jobs/5275719007?gh_jid=5275719007) |
 | HP IQ | Product Design Engineering Intern (Summer 2027) | San Francisco, CA | 2026-10-31 | [Apply](https://job-boards.greenhouse.io/hpiq/jobs/6141235004) |
 
-### Finance (34)
+### Finance (33)
 
 | Employer | Role | Location | First seen | Apply |
 | --- | --- | --- | --- | --- |
@@ -464,20 +460,21 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | University of Virginia Investment Management Company (UVIMCO) | 2028 Summer Investment Intern | Charlottesville, Virginia | 2026-11-21 | [Apply](https://job-boards.greenhouse.io/uvimco/jobs/5486467008) |
 | Galaxy Digital | 2027 Finance (Internal Audit) Intern - NYC | New York | 2026-11-21 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266826004) |
 | Robinhood | Corporate Finance Intern (Summer 2027) | New York, NY | 2026-11-18 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464) |
-| BorgWarner Inc. | Accounting Intern (January 2027 Start Date) | Auburn Hills - Michigan - USA | 2026-11-18 | [Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Accounting-Intern--January-2027-Start-Date-_R2026-4552) |
 | Schonfeld | 2027 Compensation Accounting Intern | New York, New York | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8171705) |
 | Samsung | Accounting Intern | 200 Connell Drive, Berkeley Heights, NJ | 2026-11-11 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/200-Connell-Drive-Berkeley-Heights-NJ-USA/Accounting-Intern_R121945) |
 | Galaxy Digital | 2027 Sales and Trading Internships - NYC | New York | 2026-11-05 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6242350004) |
 | State Street | State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship | Boston | 2026-11-03 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/BOSTON/State-Street-Investment-Management---Index-Strategy-Analyst---2027-Summer-Internship_R-800658) |
 | Palantir | Finance Operator Intern | New York, NY | 2026-10-31 | [Apply](https://jobs.lever.co/palantir/bd7766c4-6aea-4b37-8d47-a8864bb9bd69) |
 
-### Other (315)
+### Other (311)
 
 | Employer | Role | Location | First seen | Apply |
 | --- | --- | --- | --- | --- |
-| Hudson Pacific Properties | 2027 NextGen Summer Internship - Property Management and Operations | Seattle, WA | 2026-12-19 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/fa880d7a-66d7-4fc2-afd6-a1e0a8d3c81d) |
-| Hudson Pacific Properties | 2027 NextGen Summer Internship - Leasing | San Francisco, CA | 2026-12-19 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/c80693d7-d157-4eb8-8b18-afbb420d7002) |
-| Amentum | Intern - GN&amp;C Spring Intern | Huntsville, AL | 2026-12-19 | [Apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---GN-C-Spring-Intern_R0178919) |
+| Waymo | 2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation | Mountain View, California | 2026-12-22 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8415223) |
+| Airbnb | Legal Intern, Policy | United States | 2026-12-22 | [Apply](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) |
+| Samsung | Business Innovation Intern | Plano, TX | 2026-12-22 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Business-Innovation-Intern_R122891) |
+| Nuro | 2027 Summer Intern, MS/PhD, Scenario Reconstruction | Mountain View, California (HQ) | 2026-12-21 | [Apply](https://nuro.ai/careersitem?gh_jid=8470431) |
+| RTX | Digital Technologies Project Management Office Intern (Summer 2027) | CEDAR RAPIDS-192 \~ 1205 Continental Place NE \~ BLDG 192, IA | 2026-12-21 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-192--1205-Continental-Place-NE--BLDG-192/Digital-Technologies-Project-Management-Office-Operations-Intern--Summer-2027-_01895756) |
 | Delta Dental | Internship-Talent Strategies | Okemos, MI | 2026-12-19 | [Apply](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship-Talent-Strategies_JR101574) |
 | Lucid Motors | AME Intern - Vehicle ExT | Phoenix, AZ | 2026-12-18 | [Apply](https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007) |
 | Toyota Ventures | Robotics Intern, Prototyping and Research Operations | Cambridge, MA | 2026-12-18 | [Apply](https://jobs.lever.co/tri/4f1efb39-385b-4ff9-8e82-1459a6b22628) |
@@ -485,7 +482,6 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Lucid Motors | AME Intern - Tech Developmnent | Phoenix, AZ | 2026-12-18 | [Apply](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) |
 | Toyota Ventures | Accelerated Science Intern, Representation Learning for Molecules and Materials | Los Altos, CA | 2026-12-18 | [Apply](https://jobs.lever.co/tri/9c851b9d-169d-4bb3-b164-828098e077e7) |
 | Lucid Motors | AME Intern - Powertrain | Phoenix, AZ | 2026-12-18 | [Apply](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) |
-| Medtronic | Marketing Intern - Summer 2027 | Lafayette, Colorado | 2026-12-18 | [Apply](https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/Lafayette-Colorado-United-States-of-America/Marketing--Intern---Summer-2027_R84096) |
 | Rubrik | Sales Development Representative Internship, Summer 2027 | Austin, TX | 2026-12-18 | [Apply](https://www.rubrik.com/company/careers/departments/job.8398407?gh_jid=8398407) |
 | Oscar Health | Mergers and Acquisitions Intern | New York, New York | 2026-12-17 | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8414269) |
 | Samsung Research America | 2027 Summer Intern, Tech Incubation &amp; Acceleration | Mountain View, CA | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8981580002) |
@@ -505,7 +501,6 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Planet Labs | Intern, Communications | San Francisco, CA | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458370) |
 | Planet Labs | Intern, GTM Business Systems &amp; Automation | San Francisco, CA | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448331) |
 | Planet Labs | Intern, Talent Management &amp; Career Growth | San Francisco, CA | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460869) |
-| Ursa Major | 2027 Summer Combustion Devices Intern | Berthoud, Colorado | 2026-12-17 | [Apply](https://ursamajor.com/careers/?gh_jid=4746887005) |
 | InterSystems | Sales Operations Intern | Boston, MA | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/intersystems/jobs/8237330003) |
 | Figure AI | Test Automation Intern \[Summer 2027\] | San Jose, CA | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736958006) |
 | Schonfeld | 2027 Equity Middle Office Operations Intern | Greenwich, Connecticut | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498226) |
@@ -519,6 +514,7 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Atoms | Operations Intern | San Francisco, CA | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980717002) |
 | Empire State Realty Trust | Project Management Office Intern | New York, New York | 2026-12-16 | [Apply](https://jobs.lever.co/esrtreit/f9b99c09-6bca-4e54-9033-30ca7dfd47c7) |
 | AstraZeneca (Alexion) | Summer 2027 Intern, Injectable Drug Product Development | US - New Haven - CT | 2026-12-16 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Alexion/job/US---New-Haven---CT/Summer-2027-Intern--Injectable-Drug-Product-Development_R-266636) |
+| National Life | Insurance Systems Intern - Summer 2027 | Addison, TX; Montpelier, VT | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009) |
 | Empire State Realty Trust | Network &amp; Infrastructure Intern | New York, New York | 2026-12-16 | [Apply](https://jobs.lever.co/esrtreit/fd0e14b8-26a3-4bd7-926c-a62f6c6c1340) |
 | Morgan Stanley | PWM Intern | Denver, Colorado | 2026-12-16 | [Apply](https://ms.wd5.myworkdayjobs.com/external/job/Denver-Colorado-United-States-of-America/PWM-Intern_JR047770) |
 | Empire State Realty Trust | Leasing Intern | New York, New York | 2026-12-16 | [Apply](https://jobs.lever.co/esrtreit/36d00897-a787-4073-9d04-324d3587364d) |
@@ -528,14 +524,12 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Waymo | 2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation | Mountain View, CA | 2026-12-16 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8471060) |
 | Clera | Growth &amp; Marketing Intern / New Grad | San Francisco | 2026-12-16 | [Apply](https://jobs.ashbyhq.com/Clera/5bf4d6bd-713e-4324-9294-4dc91cafc866) |
 | Waymo | 2027 Summer Intern, PhD, Research, Multimodal LLM | Mountain View, CA | 2026-12-16 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8418200) |
-| Waymo | 2027 Summer Intern, PhD, Research, Multimodal Foundation Models | Mountain View, CA | 2026-12-16 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8306867) |
 | Anduril | 2027 Operational Support Specialist Intern | Quincy, Massachusetts | 2026-12-16 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5291693007?gh_jid=5291693007) |
 | Winklevoss Capital | Content Production Intern | New York City | 2026-12-16 | [Apply](https://jobs.ashbyhq.com/winklevosscapital/fc79339f-9acb-4412-9cd2-b835da0260da) |
 | Empire State Realty Trust | OTA Sales Intern | New York, New York | 2026-12-16 | [Apply](https://jobs.lever.co/esrtreit/d6b5fe16-474c-4a48-8433-6f6151e429c0) |
 | Lucid Motors | Indirect Procurement Intern | Amsterdam, NH | 2026-12-16 | [Apply](https://lucidmotors.com/careers/search/5327138007?gh_jid=5327138007) |
 | Morgan Stanley | Intern | Chicago, Illinois | 2026-12-16 | [Apply](https://ms.wd5.myworkdayjobs.com/external/job/Chicago-Illinois-United-States-of-America/Intern_JR047510) |
 | Clera | Founder Associate Intern | San Francisco | 2026-12-16 | [Apply](https://jobs.ashbyhq.com/Clera/10907156-2dec-4897-b016-747cd05a41e8) |
-| Waymo | 2027 Summer Intern, PhD, Research, RSI for Autonomous Driving | Mountain View, CA | 2026-12-16 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8306779) |
 | Anduril | 2027 Program Manager Intern | Honolulu, Hawaii | 2026-12-16 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007) |
 | ARGONNE (EDU PUB) | Photon Sciences Communications Content Enhancement Intern | Lemont, IL USA | 2026-12-15 | [Apply](https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Photon-Sciences-Communications-Content-Enhancement-Intern_423852) |
 | ARGONNE (EDU PUB) | Field-Based Social Storyteller Intern | Lemont, IL USA | 2026-12-15 | [Apply](https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Field-Based-Social-Storyteller-Intern_423851) |
@@ -629,6 +623,7 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Robinhood | Corporate and Commercial Legal Intern (Summer 2027) | Washington, DC | 2026-12-04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840) |
 | Toyota Ventures | Robotics Intern, Research Transfer and Operations | Los Altos, CA | 2026-12-04 | [Apply](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3) |
 | Robinhood | Enterprise Risk Management Intern (Summer 2027) | Washington, DC | 2026-12-04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861) |
+| Intel | SOC Design Verification Intern (2026 intern) | US, California, Santa Clara | 2026-12-04 | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640) |
 | Robinhood | Investor Relations Intern (Summer 2027) | New York, NY | 2026-12-04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891) |
 | Robinhood | Internal Communications Intern (Summer 2027) | New York, NY | 2026-12-04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429) |
 | GoFundMe | Corporate Affairs Intern, Summer 2027 | San Francisco, CA | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380023) |
@@ -640,7 +635,6 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Delta Dental | Internship- Talent Acquisition | Okemos, MI | 2026-12-03 | [Apply](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship--Talent-Acquisition_JR101546) |
 | GoFundMe | Revenue Enablement Intern, Summer 2027 | San Diego, CA | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380287) |
 | Toyota Ventures | Seedling Foundry Intern, Human-Scale Mobility | Los Altos, CA | 2026-12-02 | [Apply](https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704) |
-| Sony | Intern, PX Project Management | New York | 2026-12-01 | [Apply](https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/New-York/Intern--PX-Project-Management_JR-119965) |
 | Uber Freight | Sales Intern, Mid Market (Summer 2027) | Chicago, IL 60607 | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5443920008) |
 | Snowflake | Sales Development Representative Intern (Summer 2027, Atlanta) | Atlanta, GA | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/snowflake/5aabf6e6-22e2-43c3-89f7-b3202e2d655b) |
 | ICONIQ Capital | 2027 Marketing Intern | San Francisco, CA | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8385842) |
@@ -688,6 +682,7 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Toyota Ventures | Robotics Intern, Program Management and Operations | Cambridge, MA | 2026-11-19 | [Apply](https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8) |
 | Dark Wolf Solutions | University of South Florida College Fair - Internship | Tampa, FL | 2026-11-19 | [Apply](https://job-boards.greenhouse.io/darkwolfsolutions/jobs/8207405003) |
 | Toyota Ventures | Robotics Intern, Generalist Robot Learning (GRL) | Los Altos, CA | 2026-11-19 | [Apply](https://jobs.lever.co/tri/4cac9569-cc90-4dcd-96b8-d9777c35c943) |
+| Adobe | 2027 Intern - Video Production | San Francisco | 2026-11-19 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Video-Production_R173409) |
 | Toyota Ventures | Future Product Innovation Research Intern, Computational Cognitive Science | Los Altos, CA | 2026-11-18 | [Apply](https://jobs.lever.co/tri/0d74ff26-05cc-4616-bda0-97d821c9452b) |
 | Toyota Ventures | Robotics Intern, Spatial Intelligence for Robotics | Cambridge, MA | 2026-11-18 | [Apply](https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e) |
 | Toyota Ventures | Robotics Intern, World Models, Multimodal Sensing | Cambridge, MA | 2026-11-18 | [Apply](https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3) |
@@ -696,7 +691,6 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Anduril | 2027 Library Science Intern | Santa Ana, California | 2026-11-17 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5278662007?gh_jid=5278662007) |
 | Reliable Robotics | Flight Guidance Intern (Summer 2027) | Mountain View, CA | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/3df94176-256f-49be-af9a-c9a8d1d1f5e4) |
 | Reliable Robotics | System Integration &amp; Test Intern (Summer 2027) | Mountain View, CA | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/f4324206-46a8-460d-b674-53d6e0c4423a) |
-| BorgWarner Inc. | Legal Intern | Auburn Hills - Michigan - USA | 2026-11-17 | [Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Legal-Intern_R2026-4015) |
 | Coinbase | Strategic Sourcing Intern | Hybrid - New York, NY | 2026-11-17 | [Apply](https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084) |
 | Anduril | 2027 Deployment Operations Intern | Quincy, Massachusetts | 2026-11-17 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5296825007?gh_jid=5296825007) |
 | Reliable Robotics | Flight Navigation Intern (Summer 2027) | Mountain View, CA | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/abe9c754-1559-471f-b472-4c1be9ba6c2f) |
@@ -718,6 +712,7 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Xcimer Energy | Summer 2027 Internship - Experimental Lasers (Undergraduate) | Denver, CO | 2026-11-13 | [Apply](https://jobs.lever.co/xcimer/2bfa2587-23ab-4e40-a6eb-c003c072b3cd) |
 | Galaxy Digital | 2027 Construction Intern-Afton, Texas | Afton, Texas | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6256113004) |
 | Riot Games | Community Manager Intern - Summer 2027 | Los Angeles | 2026-11-12 | [Apply](https://www.riotgames.com/en/work-with-us/job/8354416?gh_jid=8354416) |
+| Copart | Corp Support Intern | Dallas, TX - Headquarters | 2026-11-12 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Corp-Support-Intern_JR112251) |
 | Riot Games | Rendering Technical Art Intern, League of Legends - Summer 2027 | Los Angeles | 2026-11-12 | [Apply](https://www.riotgames.com/en/work-with-us/job/8356830?gh_jid=8356830) |
 | Riot Games | Animation Art Intern - Summer 2027 | Los Angeles | 2026-11-12 | [Apply](https://www.riotgames.com/en/work-with-us/job/8356855?gh_jid=8356855) |
 | Riot Games | Rendering Technical Art Intern (Lighting), League of Legends - Summer 2027 | Los Angeles | 2026-11-12 | [Apply](https://www.riotgames.com/en/work-with-us/job/8356807?gh_jid=8356807) |
@@ -728,7 +723,6 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | National Information Solutions Cooperative | Intern - Test Automation | Lake Saint Louis, MO | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/nisc/jobs/8372340) |
 | Riot Games | Game Producer Intern, Teamfight Tactics (Masters/PhD) - Summer 2027 | Los Angeles | 2026-11-12 | [Apply](https://www.riotgames.com/en/work-with-us/job/8356876?gh_jid=8356876) |
 | Samsung | 5G Network Intelligence and Automation Intern | 6555 Excellence Way, Plano, TX | 2026-11-11 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/XMLNAME-5G-Network-Intelligence-and-Automation-Intern_R121959) |
-| BorgWarner Inc. | Enterprise Learning &amp; Development Intern | Auburn Hills - Michigan - USA | 2026-11-11 | [Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Enterprise-Learning---Development-Intern_R2026-4469) |
 | REGENT | Human Factors Intern (Summer) | North Kingstown, Rhode Island | 2026-11-10 | [Apply](https://jobs.ashbyhq.com/REGENT/f2a3c474-c7e6-47b5-bf78-1ebbf3298526) |
 | Scout Motors | Intern, Production | Blythewood, South Carolina | 2026-11-10 | [Apply](https://job-boards.greenhouse.io/scoutmotors/jobs/5287139007) |
 | REGENT | Electric Propulsion Unit (EPU) Intern (Summer) | North Kingstown, Rhode Island | 2026-11-10 | [Apply](https://jobs.ashbyhq.com/REGENT/eec58f59-934a-4426-95b1-312fa5d9f7c2) |
@@ -759,14 +753,13 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Match Group | Product Marketing Intern | Los Angeles, California | 2026-11-06 | [Apply](https://jobs.lever.co/matchgroup/c44982cb-4339-48ba-a097-e42fd793e724) |
 | Match Group | User Experience Research Intern | Los Angeles, California | 2026-11-06 | [Apply](https://jobs.lever.co/matchgroup/e2747122-5e35-4230-9d54-8d274dd0a713) |
 | Match Group | Social Marketing Intern | Los Angeles, California | 2026-11-06 | [Apply](https://jobs.lever.co/matchgroup/d4f57475-3ea3-4560-924b-5a5507d4f002) |
-| DoorDash | Drone Operations, Intern - Labs (Summer 2027) | San Francisco, CA | 2026-11-05 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8312381) |
+| Match Group | Technical Program Management Intern | Los Angeles, California | 2026-11-06 | [Apply](https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c) |
 | Commonwealth Fusion Systems | Intern - R&amp;D Multiphysics Simulation Intern - Spring or Summer 2027 | Somerville, MA | 2026-11-04 | [Apply](https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568) |
 | Adobe | 2027 Intern - Media &amp; Editorial Generalist | San Francisco; Seattle; United States | 2026-11-04 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Media---Editorial-Generalist_R173414) |
 | Toyota Ventures | Accelerated Science Intern, Bridging Atomistic Modeling to Real Electrochemical Systems | Los Altos, CA | 2026-11-04 | [Apply](https://jobs.lever.co/tri/44812007-50a8-49e6-87ed-3fac9fa6b418) |
 | Adobe | 2027 Intern - Brand Creative | San Francisco | 2026-11-04 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Brand-Creative_R173411) |
-| Nex | Summer 2027 \| 2D Character Artist Intern | San Jose, California | 2026-11-04 | [Apply](https://job-boards.greenhouse.io/nex/jobs/5461348008) |
-| Nex | Summer 2027 \| UI Motion Artist Intern | San Jose, California | 2026-11-04 | [Apply](https://job-boards.greenhouse.io/nex/jobs/5461373008) |
 | ParetoHealth | Sales Associate Summer Intern | Philadelphia, Pennsylvania | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725332006) |
+| Travelers | Legal Intern | Walnut Creek, CA | 2026-11-03 | [Apply](https://travelers.wd5.myworkdayjobs.com/External/job/CA---Walnut-Creek/Legal-Intern_R-53515) |
 | AccuWeather | Editorial Intern | State College, PA; Wichita, KS | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8337176) |
 | Sierra | Research Intern | San Francisco, CA | 2026-11-03 | [Apply](https://jobs.ashbyhq.com/sierra/ef896ee9-e903-4a1f-84c2-537373cb9081) |
 | KnowBe4 | Sales Development Representative Summer Internship (Hybrid) | Arlington, Virginia; Clearwater, FL | 2026-11-02 | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8919154002) |
@@ -776,24 +769,22 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Commonwealth Fusion Systems | Intern - Plasma Physics - Summer 2027 | Devens, MA | 2026-10-30 | [Apply](https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a) |
 | Toyota Ventures | Robotics Intern, Human-Machine Interaction Research | Los Altos, CA | 2026-10-30 | [Apply](https://jobs.lever.co/tri/16336213-1880-482f-87d0-b15fa4141047) |
 | Toyota Ventures | Human Interactive Driving Research Intern, Perception for Driving at the Limits | Los Altos, CA | 2026-10-30 | [Apply](https://jobs.lever.co/tri/33c33641-756d-4cd1-8238-0100af2224b8) |
+| Travelers | Risk Control Intern | Charlotte, NC; Chicago, IL; Diamond Bar, CA; and 5 more | 2026-10-30 | [Apply](https://travelers.wd5.myworkdayjobs.com/External/job/MN---St-Paul/Risk-Control-Intern_R-53498) |
 | Toyota Ventures | Human Interactive Driving Research Intern, World Models | Los Altos, CA | 2026-10-30 | [Apply](https://jobs.lever.co/tri/828d98d0-f914-404f-b537-5d05236128bb) |
 | Hive Financial Systems | Product Internship-2027 | Atlanta, Georgia | 2026-10-30 | [Apply](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274970007) |
-| BorgWarner Inc. | HR Intern | Arden - North Carolina - USA | 2026-10-30 | [Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/HR-Intern_R2026-4332) |
 | Toyota Ventures | Human Interactive Driving Research Intern, Learning-Based Control for Safe Autonomous Driving | Los Altos, CA | 2026-10-30 | [Apply](https://jobs.lever.co/tri/e67d9f3e-f731-4f66-ab87-bdc45fe45d88) |
 | Toyota Ventures | Human Interactive Driving Research Intern, Decision-Making for Driving at the Limits | Los Altos, CA | 2026-10-30 | [Apply](https://jobs.lever.co/tri/3e69a8d4-6286-4d00-8677-7597e98fdb56) |
-| BorgWarner Inc. | Operational Excellence Intern (Industrial Solutions) | Hendersonville - North Carolina - USA | 2026-10-28 | [Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Hendersonville---North-Carolina---USA/Operational-Excellence-Intern--Industrial-Solutions-_R2026-4234) |
+| CIBC | 2027 Summer Intern Equity Research (Buy Side) Chicago | Chicago, IL | 2026-10-28 | [Apply](https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Private-Equity-Chicago_2620147-1) |
 | Delta Dental | Internship - Application Development | Okemos, MI | 2026-10-28 | [Apply](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101510) |
-| BorgWarner Inc. | Government Affairs Intern - Year Round | Auburn Hills - Michigan - USA | 2026-10-28 | [Apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Government-Affairs-Intern---Year-Round_R2026-4275) |
 | Toyota Ventures | Robotics Intern, Trustworthy Learning under Uncertainty | Los Altos, CA | 2026-10-27 | [Apply](https://jobs.lever.co/tri/6f60ff79-c902-466a-912c-7ab849ce6424) |
 | Toyota Ventures | Robotics Intern, Post-Training and Continual Learning | Los Altos, CA | 2026-10-27 | [Apply](https://jobs.lever.co/tri/f6541d1f-b72f-456f-829f-bf118ac10c43) |
 | Toyota Ventures | Robotics Intern, World Foundation Models | Los Altos, CA | 2026-10-27 | [Apply](https://jobs.lever.co/tri/016bbb58-857a-4367-b1aa-0cdc9f818478) |
 | The Allen Institute for AI (Ai2) | Research Internship, Open Ecosystem | Seattle, WA | 2026-10-26 | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8319350) |
 | Adobe | 2027 MBA Intern - Corporate Development | San Francisco; United States | 2026-10-26 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-MBA-Intern---Corporate-Development_R172745) |
-| Toyota Ventures | Robotics Intern, Human Aware Interactions and Learning | Cambridge, MA | 2026-10-23 | [Apply](https://jobs.lever.co/tri/71e99c38-aa29-4414-956d-cc526644b9b7) |
 
 ## New graduate
 
-### Software (49)
+### Software (48)
 
 | Employer | Role | Location | First seen | Apply |
 | --- | --- | --- | --- | --- |
@@ -843,9 +834,8 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Shield AI | Engineer II, Software - Perception (SD/DC/Bos) - New Grad - 6139 | Arlington, VA | 2026-11-14 | [Apply](https://jobs.ashbyhq.com/shield/2aa92f37-7e2f-4c12-9f2c-1316e1a743a7) |
 | Verkada | Backend Software Engineer - University Graduate 2027 | San Mateo, CA United States | 2026-11-06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5280545007) |
 | LexisNexis Risk Solutions | Tech Accelerate Graduate Program - Software Engineer I | Alpharetta, GA | 2026-11-04 | [Apply](https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836) |
-| KION Group | Controls Engineer (New Graduate/Early Career) | Grand Rapids, MI; Henrietta, NY; Salt Lake City, UT; and 2 more | 2026-11-04 | [Apply](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Controls-Engineer--New-Graduate-Early-Career-_JR-0096964-1) |
+| KION Group | Controls Engineer (New Graduate/Early Career) | Grand Rapids, MI; Henrietta, NY; United States; and 1 more | 2026-11-04 | [Apply](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Controls-Engineer--New-Graduate-Early-Career-_JR-0096964-1) |
 | Northwood Space | Software Engineer, Platform (Early Career) | Torrance, CA | 2026-10-31 | [Apply](https://jobs.ashbyhq.com/NorthwoodSpace/f7b9e8d5-7368-4a54-b445-ff647f12b1b6) |
-| Palantir | Forward Deployed Software Engineer, New Grad - Warp Speed | New York, NY | 2026-10-23 | [Apply](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7) |
 
 ### Data and ML (14)
 
@@ -858,8 +848,8 @@ Jump to: [Internships (747)](#internships) | [New graduate (101)](#new-graduate)
 | Atoms | AI Researcher - New Grad (PhD) | San Francisco, CA | 2026-12-13 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002) |
 | Atoms | AI Researcher - New Grad (BS/MS) | San Francisco, CA | 2026-12-13 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002) |
 | Roblox | \[2027\] Data Scientist - PhD Early Career - Economy | San Mateo, CA | 2026-12-12 | [Apply](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) |
-| NewsBreak | Data Infra Engineer, New Grad | Mountain View, California | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4735080006) |
-| Adobe | 2027 University Graduate - Research Scientist/Engineer | Seattle | 2026-12-08 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582) |
+| NewsBreak | Data Infra Engineer, New Grad | Mountain View, California | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4735078006) |
+| Adobe | 2027 University Graduate - Research Scientist/Engineer | San Francisco; Seattle | 2026-12-03 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600) |
 | Affirm | Compensation Analyst I, Early Career | New York, New York | 2026-11-28 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8200669003) |
 | Scout AI | AI Engineer (New Grad, 2027) | Sunnyvale, CA | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed) |
 | Roblox | \[2027\] Data Scientist - PhD Early Career - Safety | San Mateo, CA | 2026-11-19 | [Apply](https://careers.roblox.com/jobs/8384186?gh_jid=8384186) |
@@ -930,6 +920,45 @@ These rows were on the list and are not in the latest check. The posting may be 
 
 | Employer | Role | Location | First seen | Left the list |
 | --- | --- | --- | --- | --- |
+| Waymo | 2027 Summer Intern, PhD, AI Foundations - Recipes | Mountain View, CA | 2026-12-16 | 2026-12-22 |
+| Toyota Ventures | Robotics Intern, Human Aware Interactions and Learning | Cambridge, MA | 2026-10-23 | 2026-12-22 |
+| Sony | Intern, PX Project Management | New York | 2026-12-01 | 2026-12-22 |
+| BorgWarner Inc. | Software Test Intern | Auburn Hills - Michigan - USA | 2026-11-05 | 2026-12-22 |
+| Sonatype | Software Engineer Intern - 2027 Summer | Atlanta, GA - Hybrid | 2026-12-04 | 2026-12-22 |
+| OpenSesame | AI Product Builder Intern | Austin, Texas | 2026-11-26 | 2026-12-22 |
+| Hudson Pacific Properties | 2027 NextGen Summer Internship - Property Management and Operations | Seattle, WA | 2026-12-19 | 2026-12-22 |
+| Rivian and Volkswagen Group Technologies | Data Engineering Intern - AI &amp; Analytics (Summer 2027) | Palo Alto, California | 2026-10-29 | 2026-12-22 |
+| DoorDash | Mechanical Engineering, Intern - Labs (Summer 2027) | Oakland, CA | 2026-11-01 | 2026-12-22 |
+| BorgWarner Inc. | Operational Excellence Intern (Industrial Solutions) | Hendersonville - North Carolina - USA | 2026-10-28 | 2026-12-22 |
+| BorgWarner Inc. | Legal Intern | Auburn Hills - Michigan - USA | 2026-11-17 | 2026-12-22 |
+| BorgWarner Inc. | Enterprise Learning &amp; Development Intern | Auburn Hills - Michigan - USA | 2026-11-11 | 2026-12-22 |
+| Palantir | Forward Deployed Software Engineer, Internship - Warp Speed | New York, NY | 2026-10-23 | 2026-12-22 |
+| Palantir | Forward Deployed Software Engineer, New Grad - Warp Speed | New York, NY | 2026-10-23 | 2026-12-22 |
+| BorgWarner Inc. | Accounting Intern (January 2027 Start Date) | Auburn Hills - Michigan - USA | 2026-11-18 | 2026-12-22 |
+| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Applications, Infotainment &amp; Mobile (Summer 2027) | Palo Alto, California | 2026-10-29 | 2026-12-22 |
+| Astera Labs | Mechanical Solutions Architect Intern | Seattle, WA | 2026-11-02 | 2026-12-22 |
+| Twitch | Undergrad Software Engineering Intern (Grad Year: Winter 2027) | San Francisco, CA | 2026-10-24 | 2026-12-22 |
+| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Connected Systems (Summer 2027) | Palo Alto, California | 2026-10-29 | 2026-12-22 |
+| BorgWarner Inc. | HR Intern | Arden - North Carolina - USA | 2026-10-30 | 2026-12-22 |
+| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Embedded Platforms (Summer 2027) | Palo Alto, California | 2026-10-29 | 2026-12-22 |
+| Medtronic | Marketing Intern - Summer 2027 | Lafayette, Colorado | 2026-12-18 | 2026-12-22 |
+| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Vehicle Controls (Summer 2027) | Palo Alto, California | 2026-10-29 | 2026-12-22 |
+| Hudson Pacific Properties | 2027 NextGen Summer Internship - Leasing | San Francisco, CA | 2026-12-19 | 2026-12-22 |
+| Ursa Major | 2027 Summer Combustion Devices Intern | Berthoud, Colorado | 2026-12-17 | 2026-12-22 |
+| Waymo | 2027 Summer Intern, PhD, Research, Multimodal Foundation Models | Mountain View, CA | 2026-12-16 | 2026-12-22 |
+| Amentum | Intern - GN&amp;C Spring Intern | Huntsville, AL | 2026-12-19 | 2026-12-22 |
+| DoorDash | Drone Operations, Intern - Labs (Summer 2027) | San Francisco, CA | 2026-11-05 | 2026-12-22 |
+| Rivian and Volkswagen Group Technologies | Electromechanical Design Engineering Intern (Summer 2027) | Palo Alto, California | 2026-10-29 | 2026-12-22 |
+| BorgWarner Inc. | Manufacturing Execution System Intern | Hendersonville - North Carolina - USA | 2026-11-05 | 2026-12-22 |
+| Nex | Summer 2027 \| 2D Character Artist Intern | San Jose, California | 2026-11-04 | 2026-12-22 |
+| Nex | Summer 2027 \| UI Motion Artist Intern | San Jose, California | 2026-11-04 | 2026-12-22 |
+| Waymo | 2027 Summer Intern, BS/MS, Machine Learning Engineer | Mountain View, California | 2026-12-16 | 2026-12-22 |
+| Sony | Research Intern on Generative and Protective AI for Content Creation | United States | 2026-12-03 | 2026-12-22 |
+| Twitch | Undergrad Software Engineering Intern (Grad Year: Spring 2028) | San Francisco, CA | 2026-10-24 | 2026-12-22 |
+| BorgWarner Inc. | Government Affairs Intern - Year Round | Auburn Hills - Michigan - USA | 2026-10-28 | 2026-12-22 |
+| Waymo | 2027 Summer Intern, PhD, Research, RSI for Autonomous Driving | Mountain View, CA | 2026-12-16 | 2026-12-22 |
+| Tencent | Mechanical Engineering Intern | US-Washington-Bellevue | 2026-11-20 | 2026-12-22 |
+| Skydio | Frontend Software Engineer Intern | San Mateo, California | 2026-10-24 | 2026-12-22 |
 | National Life | Actuarial Systems Intern - Summer 2027 | Addison, TX; Montpelier, VT | 2026-12-16 | 2026-12-21 |
 | Ursa Major | 2027 Summer Ballistics Analyst Intern | Berthoud, Colorado | 2026-12-17 | 2026-12-21 |
 | Waymo | 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation | Mountain View, California | 2026-12-16 | 2026-12-21 |
@@ -959,19 +988,16 @@ These rows were on the list and are not in the latest check. The posting may be 
 | 3M | Internship - 2027 Undergraduate Field Sales Intern - Consumer Business Group (CBG) | US, Minnesota, Maplewood | 2026-11-16 | 2026-12-21 |
 | Cerebras Systems | Power Validation Engineer New Grad | Sunnyvale, CA | 2026-12-10 | 2026-12-21 |
 | State Street | Full Stack Development Intern, Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 2026-11-18 | 2026-12-21 |
-| Copart | Software Engineering Intern | Dallas, TX - Headquarters | 2026-10-23 | 2026-12-21 |
 | Motorola | Presales Business Manager - Internship 2027 | Allen, TX (TX139), More... | 2026-11-03 | 2026-12-21 |
 | Rivian and Volkswagen Group Technologies | Mechanical Lab Engineering Intern (May/June - December 2027) | Palo Alto, California | 2026-12-08 | 2026-12-21 |
 | ParetoHealth | Cost Containment Summer Intern | Philadelphia, Pennsylvania | 2026-11-03 | 2026-12-21 |
 | Copart | SDET Intern | Dallas, TX - Headquarters | 2026-10-23 | 2026-12-21 |
 | Amentum | Propulsion Structures Summer Intern | Huntsville, AL | 2026-12-18 | 2026-12-21 |
-| Match Group | Technical Program Management Intern | Los Angeles, California | 2026-11-06 | 2026-12-21 |
 | RTX | Software Engineering Intern (Summer 2027) | CEDAR RAPIDS-121 \~ 350 Collins Rd NE \~ BLDG 121, IA | 2026-12-18 | 2026-12-21 |
 | Intel | Agentic AI - Data Science &amp; Analytics (Graduate Intern) | US, Oregon, Hillsboro | 2026-12-16 | 2026-12-21 |
 | Shield AI | Electrical Engineer I - New Grad (BOS) | Boston, MA | 2026-11-22 | 2026-12-21 |
 | Adobe | 2027 MBA Intern - Digital Strategy Associate, Strategic Advisory | New York | 2026-10-22 | 2026-12-21 |
 | Saviynt | Research Scientist Intern - PhD | Milpitas, California | 2026-10-27 | 2026-12-21 |
-| Adobe | 2027 Intern - Video Production | San Francisco | 2026-11-19 | 2026-12-21 |
 | BorgWarner Inc. | Advanced Inverter Electrical Engineering Intern | Kokomo Technical Center - Indiana - USA | 2026-10-21 | 2026-12-21 |
 | State Street | Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 2026-11-18 | 2026-12-21 |
 | Cerebras Systems | Electrical Engineer New Grad | Sunnyvale, CA | 2026-12-10 | 2026-12-21 |
@@ -982,22 +1008,18 @@ These rows were on the list and are not in the latest check. The posting may be 
 | Sony | Research Engineer Intern (Ethical Creative and Protective AI Lab) | New York; United States | 2026-10-21 | 2026-12-20 |
 | Motorola | COEE Presales System Engineer (2027 Internship) | Chicago, IL | 2026-10-26 | 2026-12-20 |
 | Boeing | Early Career Structures Repair &amp; Modification Technician - C-17 (4699) | USA - San Antonio, TX | 2026-12-17 | 2026-12-20 |
-| Travelers | Legal Intern | Walnut Creek, CA | 2026-11-03 | 2026-12-20 |
 | Figure AI | Developer Productivity Intern \[Winter 2027\] | San Jose, CA | 2026-10-24 | 2026-12-20 |
 | Jabil | Human Resources Intern | Albuquerque, NM | 2026-12-01 | 2026-12-20 |
 | 3M | Internship - 2027 Undergraduate Global Strategic Procurement Intern | US, Minnesota, Maplewood | 2026-11-28 | 2026-12-20 |
 | Crusoe | Marketing Events Intern | San Francisco, CA - US | 2026-12-09 | 2026-12-20 |
 | Motorola | Software System Technologist Intern (Summer 2027 Internship) | Allen, TX (TX139) | 2026-11-10 | 2026-12-20 |
 | Shield AI | June 2027 Co-op - Reliability Engineering &#35;5953 | Dallas, TX | 2026-11-19 | 2026-12-20 |
-| Copart | Strategic Analyst Intern | Dallas, TX - Headquarters | 2026-11-06 | 2026-12-20 |
 | Travelers | Decision Science - Marketing &amp; Communications Intern | Hartford, CT | 2026-10-21 | 2026-12-20 |
 | Motorola | Supply Chain Internship - Summer 2027 (Hybrid) | Chicago, IL | 2026-11-11 | 2026-12-20 |
 | Lightmatter | Photonics Engineer Intern - Summer 2027 | Boston, MA | 2026-11-22 | 2026-12-20 |
 | Skydio | Electrical Engineer Intern | San Mateo, California | 2026-11-19 | 2026-12-20 |
 | 3M | Internship - 2027 Undergraduate Logistics Analyst Intern | United States; US, Illinois, Dekalb; US, Minnesota, Maplewood | 2026-11-28 | 2026-12-20 |
-| Travelers | Risk Control Intern | Charlotte, NC; Chicago, IL; Diamond Bar, CA; and 5 more | 2026-10-30 | 2026-12-20 |
 | Intel | Foundry Construction, Supply Chain and Sourcing - (Graduate Intern) | US, New Mexico, Albuquerque | 2026-12-02 | 2026-12-20 |
-| Copart | Corp Support Intern | Dallas, TX - Headquarters | 2026-11-12 | 2026-12-20 |
 | Crusoe | Communications Intern | San Francisco, CA - US | 2026-12-09 | 2026-12-20 |
 | CACI | Cyber Security Intern - Summer 2027 | Sterling, VA | 2026-12-15 | 2026-12-20 |
 | Jabil | Marketing and Communications Intern | Claremont, NH | 2026-12-17 | 2026-12-20 |
@@ -1005,7 +1027,6 @@ These rows were on the list and are not in the latest check. The posting may be 
 | Crusoe | Content and Social Media Marketing Intern | San Francisco, CA - US | 2026-11-23 | 2026-12-20 |
 | State Street | State Street Alpha - Summer Internship 2027 | Boston, Massachusetts | 2026-12-17 | 2026-12-20 |
 | State Street | Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 2026-11-13 | 2026-12-20 |
-| Copart | AV Engineer Intern | US Tech Infra/Ops 729 | 2026-11-12 | 2026-12-20 |
 | State Street | Data Engineering &amp; Product, Technology Intern - Full-time Internship (Jan - June 2027) | Boston, Massachusetts; Quincy, Massachusetts | 2026-11-19 | 2026-12-20 |
 | GoFundMe | MBA Product Management Internship, Summer 2027 | San Francisco, CA | 2026-12-03 | 2026-12-20 |
 | Podium Automation | Electrical Engineer Intern (Summer 2027) | New York City | 2026-12-04 | 2026-12-20 |
@@ -1335,7 +1356,6 @@ These rows were on the list and are not in the latest check. The posting may be 
 | Amentum | Systems &amp; Digital Engineering Support Spring Intern | Huntsville, AL | 2026-12-10 | 2026-12-15 |
 | Travelers | Marketing &amp; Communications Intern | Hartford, CT | 2026-10-21 | 2026-12-15 |
 | RTX | Trident General Engineering Intern | PITTSFIELD-540-CUST \~ 540 Merrill Rd \~ MERRILL (External Site), MA | 2026-12-11 | 2026-12-15 |
-| RTX | Mechanical Engineering Intern (Summer 2027) | CARLSBAD-582 \~ 2752 Loker Ave W \~ LOKER, CA | 2026-12-11 | 2026-12-15 |
 | Tencent | Large Model Algorithm Researcher Intern | US-California-Palo Alto | 2026-12-05 | 2026-12-15 |
 | Inversion Space | Manufacturing Engineer - Summer Internship 2027 | Playa Vista, California | 2026-11-04 | 2026-12-15 |
 | Point72 Asset Management | Quantitative Developer Intern | New York | 2026-11-01 | 2026-12-15 |
@@ -1376,42 +1396,6 @@ These rows were on the list and are not in the latest check. The posting may be 
 | ID.me | Summer 2027 - General Program (New Grad) | Mountain View, CA | 2026-10-27 | 2026-12-15 |
 | Pattern | UX Design Intern - Summer 2027 | Lehi, UT | 2026-11-05 | 2026-12-15 |
 | Figure AI | Embedded Software Engineering Intern \[Winter 2027\] | San Jose, CA | 2026-10-15 | 2026-12-15 |
-| Robinhood | Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027) | Menlo Park, CA | 2026-10-23 | 2026-12-14 |
-| Reliable Robotics | Avionics Intern (Summer 2027) | Mountain View, CA | 2026-11-17 | 2026-12-14 |
-| DataRobot | Software Design Engineer Intern | Boston, Massachusetts; San Francisco, California; Seattle, Washington; and 1 more | 2026-11-08 | 2026-12-14 |
-| Path Robotics | Manufacturing Design Engineering Internship | Columbus, Ohio | 2026-10-25 | 2026-12-14 |
-| Arc | Electrical Engineering Intern - Powertrain | Torrance, CA | 2026-10-29 | 2026-12-14 |
-| RF-SMART | Human Resource Intern - Summer 2027 | Jacksonville, Florida | 2026-10-24 | 2026-12-14 |
-| Skydio | Software Engineer Intern - Summer 2027 | San Mateo, California | 2026-10-17 | 2026-12-14 |
-| Zipline | Maps Intern (Spring 2027) | South San Francisco, California | 2026-10-20 | 2026-12-14 |
-| Zipline | Maps Intern (Summer 2027) | South San Francisco, California | 2026-10-20 | 2026-12-14 |
-| Zipline | Commercial Marketplace Strategy and Operations Intern (Summer 2027) | South San Francisco, California | 2026-10-26 | 2026-12-14 |
-| Wing | Machine Learning Engineering Intern, Summer 2027 | Palo Alto, California | 2026-10-16 | 2026-12-14 |
-| 3M | Internship - 2027 Undergraduate Sales Enablement, Operations &amp; Analytics Intern - Safety &amp; Industrial Business Group (SIBG) | United States; US, Minnesota, Maplewood; US, Texas, Austin | 2026-11-13 | 2026-12-14 |
-| Zipline | Zip Motion Planning Intern (Summer 2027) | South San Francisco, California | 2026-10-20 | 2026-12-14 |
-| RTX | Tool Design Engineering Intern (Summer 2027) | WINDSOR LOCKS-B1 \~ 1 Hamilton Rd \~ BLDG 1, CT | 2026-12-10 | 2026-12-14 |
-| 3M | Internship - 2027 Undergraduate Sales Intern - Transportation &amp; Electronics Business Group (TEBG) | Dallas, Virtual, TX; United States; US, Minnesota, Maplewood; and 1 more | 2026-11-13 | 2026-12-14 |
-| Zipline | Controls Engineer Intern (Spring 2027) | South San Francisco, California | 2026-10-20 | 2026-12-14 |
-| 3M | Internship - 2027 Undergraduate Marketing Intern - Transportation &amp; Electronics Business Group (TEBG) | US, Minnesota, Maplewood | 2026-11-13 | 2026-12-14 |
-| 3M | Internship - 2027 Undergraduate 3M SIBG Undergraduate Marketing Intern - Safety &amp; Industrial Business Group (SIBG) | United States; US, Minnesota, Maplewood; US, Texas, Austin | 2026-11-13 | 2026-12-14 |
-| Tenstorrent | Systems Intern - Validation, Software, Design, Architecture &amp; Packaging (USA) | Austin, Texas; Santa Clara, California | 2026-11-02 | 2026-12-14 |
-| Reframe Systems | Business Operations Associate (January 2027 Co-op) | Billerica, MA | 2026-11-12 | 2026-12-14 |
-| RTX | Application Resiliency &amp; Governance Intern (Summer 2027) | FARMINGTON-0004 \~ 4 Farm Springs Rd \~ 4 FARM SPRINGS, CT | 2026-12-10 | 2026-12-14 |
-| Zipline | Strategic Finance Intern (Spring 2027) | South San Francisco, California | 2026-10-23 | 2026-12-14 |
-| Zoox | MBA Program Manager Intern \[Summer 2027\] | Foster City, CA | 2026-11-09 | 2026-12-14 |
-| Zipline | Global Supply Management Intern (Spring 2027) | South San Francisco, California | 2026-10-23 | 2026-12-14 |
-| 3M | Internship - Spring 2027 / Fall 2027 Packaging Solutions Co-op | US, Minnesota, Maplewood | 2026-11-13 | 2026-12-14 |
-| 3M | Internship - 2027 Undergraduate Finance Intern | US, Minnesota, Maplewood | 2026-11-25 | 2026-12-14 |
-| Zipline | Aerodynamics Intern (Spring 2027) | South San Francisco, California | 2026-10-20 | 2026-12-14 |
-| Duolingo | Product Designer, Thrive Intern | Pittsburgh, PA | 2026-11-12 | 2026-12-14 |
-| Anduril | 2027 Finance Data Analyst Intern | Costa Mesa, California | 2026-11-17 | 2026-12-14 |
-| 3M | Internship - 2027 Undergraduate Sales Enablement, Analytics &amp; Operations Intern - Transportation &amp; Electronics Business Group (TEBG) | Dallas, Virtual, TX; United States; US, Minnesota, Maplewood; and 1 more | 2026-11-13 | 2026-12-14 |
-| Amentum | Mechanical Maintenance Technician II - Intern | Clayton, OH | 2026-12-10 | 2026-12-14 |
-| Zipline | Community Engagement Intern (Summer 2027) | Austin, Texas; Dallas-Fort Worth, Texas; Phoenix, Arizona | 2026-10-29 | 2026-12-14 |
-| Wing | Aerodynamics Engineering Intern, Summer 2027 | Palo Alto, California | 2026-10-16 | 2026-12-14 |
-| Adobe | 2027 University Graduate - Applied Scientist | Seattle | 2026-12-03 | 2026-12-14 |
-| KnowBe4 | Brand Marketing Summer Internship (Hybrid) | Arlington, Virginia | 2026-12-10 | 2026-12-14 |
-| Apex | Mission Integration Engineer Internship (Spring or Summer 2027) | Los Angeles | 2026-10-29 | 2026-12-14 |
 
 ## Large employers with their own careers sites
 
