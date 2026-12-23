@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T15:40:11.086Z",
+  "generated_at": "2026-12-23T15:40:15.665Z",
   "open": [
+    {
+      "list_id": "00c5811d3781",
+      "employer": "CYLNDR Studios",
+      "title": "CYLNDR Studios Internship - Jr. Content Creator",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "Durham, NC, New York, NY"
+      ],
+      "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510183",
+      "first_seen": "2026-12-23"
+    },
+    {
+      "list_id": "48af8478df96",
+      "employer": "CYLNDR Studios",
+      "title": "CYLNDR Studios Internship - Jr. Designer",
+      "kind": "internship",
+      "field": "Product",
+      "locations": [
+        "Durham, NC, New York, NY"
+      ],
+      "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510099",
+      "first_seen": "2026-12-23"
+    },
+    {
+      "list_id": "d017be7fc056",
+      "employer": "CIBC",
+      "title": "2027 Summer Intern - Loan Operations",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Loan-Operations_2620128",
+      "first_seen": "2026-12-23"
+    },
     {
       "list_id": "41b44b776009",
       "employer": "Waymo",
@@ -27,15 +63,39 @@
       "first_seen": "2026-12-22"
     },
     {
+      "list_id": "7c13e0479267",
+      "employer": "Copart",
+      "title": "Strategic Analyst Intern - Remote",
+      "kind": "internship",
+      "field": "Data and ML",
+      "locations": [
+        "Dallas, TX - Headquarters"
+      ],
+      "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446",
+      "first_seen": "2026-12-22"
+    },
+    {
       "list_id": "87683a1311ec",
       "employer": "Samsung",
       "title": "Business Innovation Intern",
       "kind": "internship",
       "field": "Other",
       "locations": [
-        "Plano, TX"
+        "6625 Excellence Way, Plano, TX"
       ],
       "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Business-Innovation-Intern_R122891",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "list_id": "89c5c81a0e87",
+      "employer": "RTX",
+      "title": "Electrical Engineer Intern (Summer 2027)(Onsite)",
+      "kind": "internship",
+      "field": "Hardware",
+      "locations": [
+        "CEDAR RAPIDS-112 ~ 400 Collins Rd NE ~ BLDG 112, IA"
+      ],
+      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-112--400-Collins-Rd-NE--BLDG-112/Electrical-Engineer-Intern--Summer-2027--Onsite-_01881651",
       "first_seen": "2026-12-22"
     },
     {
@@ -69,7 +129,7 @@
       "kind": "internship",
       "field": "Data and ML",
       "locations": [
-        "Plano, TX"
+        "6625 Excellence Way, Plano, TX"
       ],
       "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815",
       "first_seen": "2026-12-22"
@@ -168,6 +228,18 @@
         "CEDAR RAPIDS-192 ~ 1205 Continental Place NE ~ BLDG 192, IA"
       ],
       "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-192--1205-Continental-Place-NE--BLDG-192/Digital-Technologies-Project-Management-Office-Operations-Intern--Summer-2027-_01895756",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "list_id": "a73e9e7fd8ae",
+      "employer": "Clera",
+      "title": "Strategic Operations Intern",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "San Francisco"
+      ],
+      "url": "https://jobs.ashbyhq.com/Clera/c7034e21-ca7a-4df3-9c1c-7930849a8c1c",
       "first_seen": "2026-12-21"
     },
     {
@@ -863,18 +935,6 @@
       "first_seen": "2026-12-17"
     },
     {
-      "list_id": "55b790e493e6",
-      "employer": "Intel",
-      "title": "Facilities Technician Intern",
-      "kind": "internship",
-      "field": "Other",
-      "locations": [
-        "US, Arizona, Phoenix"
-      ],
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Facilities-Technician-Intern_JR0289975",
-      "first_seen": "2026-12-17"
-    },
-    {
       "list_id": "5a553eb0695e",
       "employer": "SambaNova Systems",
       "title": "Physical Design Engineer Intern",
@@ -1238,18 +1298,6 @@
         "Newark, CA"
       ],
       "url": "https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007",
-      "first_seen": "2026-12-17"
-    },
-    {
-      "list_id": "cf5e2e61403f",
-      "employer": "Intel",
-      "title": "AI/LLM Engineering PhD Intern",
-      "kind": "internship",
-      "field": "Data and ML",
-      "locations": [
-        "US, Oregon, Hillsboro"
-      ],
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233",
       "first_seen": "2026-12-17"
     },
     {
@@ -1728,18 +1776,6 @@
       "first_seen": "2026-12-16"
     },
     {
-      "list_id": "294672367eda",
-      "employer": "Waymo",
-      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
-      "kind": "internship",
-      "field": "Data and ML",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
-      "first_seen": "2026-12-16"
-    },
-    {
       "list_id": "2e05b0902972",
       "employer": "Mistral AI",
       "title": "Applied Scientist (Internship)",
@@ -1870,18 +1906,6 @@
         "San Francisco, California"
       ],
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
-      "first_seen": "2026-12-16"
-    },
-    {
-      "list_id": "5a0a4abe7402",
-      "employer": "Motorola",
-      "title": "Communications Systems Engineering Intern (2027 Internship) - In Office",
-      "kind": "internship",
-      "field": "Software",
-      "locations": [
-        "Allen, TX (TX139)"
-      ],
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Communications-Systems-Engineering-Intern--2027-Internship----In-Office_R70065",
       "first_seen": "2026-12-16"
     },
     {
@@ -2027,18 +2051,6 @@
         "Washington, District of Columbia"
       ],
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007",
-      "first_seen": "2026-12-16"
-    },
-    {
-      "list_id": "99bd08986a76",
-      "employer": "Waymo",
-      "title": "2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency",
-      "kind": "internship",
-      "field": "Data and ML",
-      "locations": [
-        "Mountain View, CA"
-      ],
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8287385",
       "first_seen": "2026-12-16"
     },
     {
@@ -2507,18 +2519,6 @@
         "Denver, CO"
       ],
       "url": "https://jobs.lever.co/xcimer/90cbe0ea-243b-452a-b132-5806fdcf0e84",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "list_id": "a73e9e7fd8ae",
-      "employer": "Clera",
-      "title": "Strategic Operations Intern",
-      "kind": "internship",
-      "field": "Other",
-      "locations": [
-        "San Francisco"
-      ],
-      "url": "https://jobs.ashbyhq.com/Clera/2156ba17-fcf4-4216-bf3a-f77fa567d427",
       "first_seen": "2026-12-15"
     },
     {
@@ -3014,18 +3014,6 @@
       "first_seen": "2026-12-12"
     },
     {
-      "list_id": "d7bce3e9f350",
-      "employer": "Anduril",
-      "title": "2027 New Grad Low Observables Engineer",
-      "kind": "new_grad",
-      "field": "Software",
-      "locations": [
-        "Costa Mesa, California"
-      ],
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269789007?gh_jid=5269789007",
-      "first_seen": "2026-12-12"
-    },
-    {
       "list_id": "f46a20e061d2",
       "employer": "Anduril",
       "title": "2027 Optical Payload Engineer Intern",
@@ -3168,18 +3156,6 @@
         "Southfield, MI"
       ],
       "url": "https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007",
-      "first_seen": "2026-12-11"
-    },
-    {
-      "list_id": "8979fe8499da",
-      "employer": "BorgWarner Inc.",
-      "title": "Quality Intern",
-      "kind": "internship",
-      "field": "Other",
-      "locations": [
-        "Auburn Hills - Michigan - USA"
-      ],
-      "url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Quality-Intern_R2026-4719",
       "first_seen": "2026-12-11"
     },
     {
@@ -3460,6 +3436,18 @@
         "Palo Alto, CA"
       ],
       "url": "https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "list_id": "89adf78ccb0a",
+      "employer": "RTX",
+      "title": "Application Resiliency & Governance Intern (Summer 2027)",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "FARMINGTON-0004 ~ 4 Farm Springs Rd ~ 4 FARM SPRINGS, CT"
+      ],
+      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-FARMINGTON-0004--4-Farm-Springs-Rd--4-FARM-SPRINGS/Application-Resiliency---Governance-Intern--Summer-2027-_01892718",
       "first_seen": "2026-12-10"
     },
     {
@@ -5131,18 +5119,6 @@
       "first_seen": "2026-12-01"
     },
     {
-      "list_id": "8cd126e36310",
-      "employer": "Amerivet",
-      "title": "Associate Veterinarian | New Graduates Welcome | Build Your Clinical Confidence",
-      "kind": "new_grad",
-      "field": "Other",
-      "locations": [
-        "Fayetteville, NC"
-      ],
-      "url": "https://amerivet.wd5.myworkdayjobs.com/Amerivet/job/Fayetteville-NC/Associate-Veterinarian---New-Graduates-Welcome---Build-Your-Clinical-Confidence_JR109907",
-      "first_seen": "2026-12-01"
-    },
-    {
       "list_id": "a977375daba1",
       "employer": "Uber Freight",
       "title": "Management Trainee Professional (New Grad) - 2027",
@@ -5636,18 +5612,6 @@
       "first_seen": "2026-11-26"
     },
     {
-      "list_id": "50a8226ee4e9",
-      "employer": "Scout AI",
-      "title": "AI Engineer Intern - Fury Team (Summer 2027)",
-      "kind": "internship",
-      "field": "Data and ML",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "url": "https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99",
-      "first_seen": "2026-11-26"
-    },
-    {
       "list_id": "665b8682d717",
       "employer": "REGENT",
       "title": "Design Co-Op (Spring)",
@@ -5802,18 +5766,6 @@
         "Sunnyvale, California - HQ"
       ],
       "url": "https://jobs.ashbyhq.com/illumio/579db2b8-a67c-487c-827e-af88c8bceba8",
-      "first_seen": "2026-11-24"
-    },
-    {
-      "list_id": "0a24a6c88c4b",
-      "employer": "Samsung",
-      "title": "5G vRAN Automation Intern",
-      "kind": "internship",
-      "field": "Other",
-      "locations": [
-        "6555 Excellence Way, Plano, TX"
-      ],
-      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/XMLNAME-5G-vRAN-Automation-Intern_R122025",
       "first_seen": "2026-11-24"
     },
     {
@@ -5973,18 +5925,6 @@
       "first_seen": "2026-11-24"
     },
     {
-      "list_id": "b171a41442ac",
-      "employer": "Samsung",
-      "title": "Data Engineer Intern",
-      "kind": "internship",
-      "field": "Data and ML",
-      "locations": [
-        "6555 Excellence Way, Plano, TX"
-      ],
-      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374",
-      "first_seen": "2026-11-24"
-    },
-    {
       "list_id": "b268aa327bcd",
       "employer": "RTX",
       "title": "Systems Engineering Co-op (Summer/Fall 2027)",
@@ -6006,18 +5946,6 @@
         "Sunnyvale, California - HQ"
       ],
       "url": "https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293",
-      "first_seen": "2026-11-24"
-    },
-    {
-      "list_id": "cbf5e14abf1a",
-      "employer": "Samsung",
-      "title": "Software Development Engineer - Intern",
-      "kind": "internship",
-      "field": "Software",
-      "locations": [
-        "645 Clyde Avenue, Mountain View, CA"
-      ],
-      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018",
       "first_seen": "2026-11-24"
     },
     {
@@ -6660,18 +6588,6 @@
       "first_seen": "2026-11-21"
     },
     {
-      "list_id": "9f9268d251b6",
-      "employer": "Samsung",
-      "title": "Product Management Tools and Automation Intern",
-      "kind": "internship",
-      "field": "Product",
-      "locations": [
-        "6555 Excellence Way, Plano, TX"
-      ],
-      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Product-Management-Tools-and-Automation-Intern_R122022",
-      "first_seen": "2026-11-21"
-    },
-    {
       "list_id": "ae99b63c5c8f",
       "employer": "Anduril",
       "title": "RF Integration Systems Engineer, Early Career",
@@ -6768,18 +6684,6 @@
       "first_seen": "2026-11-20"
     },
     {
-      "list_id": "20b527379b1d",
-      "employer": "Samsung",
-      "title": "Business Operations & Data Analytics Intern",
-      "kind": "internship",
-      "field": "Data and ML",
-      "locations": [
-        "6555 Excellence Way, Plano, TX"
-      ],
-      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Business-Operations---Data-Analytics-Intern_R122135",
-      "first_seen": "2026-11-20"
-    },
-    {
       "list_id": "41d12c89196b",
       "employer": "Pacific Fusion",
       "title": "Summer 2027 Modeling and Simulation Intern",
@@ -6849,6 +6753,18 @@
         "San Leandro, CA"
       ],
       "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009",
+      "first_seen": "2026-11-20"
+    },
+    {
+      "list_id": "f746eebfe9f2",
+      "employer": "Tencent",
+      "title": "Mechanical Engineering Intern",
+      "kind": "internship",
+      "field": "Hardware",
+      "locations": [
+        "US-Washington-Bellevue"
+      ],
+      "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/Mechanical-Engineering-Intern_R108380-1",
       "first_seen": "2026-11-20"
     },
     {
@@ -7356,18 +7272,6 @@
       "first_seen": "2026-11-17"
     },
     {
-      "list_id": "7ff8854d729e",
-      "employer": "Samsung",
-      "title": "Technical Product Management Intern ( D2C Shopping Experiences (Mobile & Consumer Electronics)",
-      "kind": "internship",
-      "field": "Product",
-      "locations": [
-        "645 Clyde Avenue, Mountain View, CA"
-      ],
-      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Technical-Product-Management-Intern---D2C-Shopping-Experiences--Mobile---Consumer-Electronics-_R122020",
-      "first_seen": "2026-11-17"
-    },
-    {
       "list_id": "8cd42d0aad77",
       "employer": "Reliable Robotics",
       "title": "Flight Software Engineer Intern (Summer 2027)",
@@ -7501,18 +7405,6 @@
       "first_seen": "2026-11-17"
     },
     {
-      "list_id": "ef3e5c071385",
-      "employer": "Samsung",
-      "title": "2027 SARC/ACL R&D Internship Program - Multiple Engineering Teams",
-      "kind": "internship",
-      "field": "Software",
-      "locations": [
-        "Austin, TX"
-      ],
-      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/XMLNAME-2027-SARC-ACL-R-D-Internship-Program---Multiple-Engineering-Teams_R122278-1",
-      "first_seen": "2026-11-17"
-    },
-    {
       "list_id": "f3698324cc12",
       "employer": "Galaxy Digital",
       "title": "2027 Environmental Health & Safety Engineer Intern-Afton Texas",
@@ -7534,18 +7426,6 @@
         "New York, New York"
       ],
       "url": "https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9",
-      "first_seen": "2026-11-17"
-    },
-    {
-      "list_id": "f7ff7bf08307",
-      "employer": "Samsung",
-      "title": "RAN System Performance Intern",
-      "kind": "internship",
-      "field": "Other",
-      "locations": [
-        "6555 Excellence Way, Plano, TX"
-      ],
-      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/RAN-System-Performance-Intern_R122138",
       "first_seen": "2026-11-17"
     },
     {
@@ -7582,18 +7462,6 @@
         "Seattle, WA"
       ],
       "url": "https://jobs.ashbyhq.com/shield/a0ea5b02-79ed-48e8-b2a6-e31443dd5411",
-      "first_seen": "2026-11-16"
-    },
-    {
-      "list_id": "745e908453a5",
-      "employer": "General Dynamics Information Technology",
-      "title": "JMSC-P Boundary Enclave Administrator Intern",
-      "kind": "internship",
-      "field": "Other",
-      "locations": [
-        "USA HI Schofield"
-      ],
-      "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-HI-Schofield/JMSC-P-Boundary-Enclave-Administrator-Intern_RQ231969-2",
       "first_seen": "2026-11-16"
     },
     {
@@ -9381,18 +9249,6 @@
       "first_seen": "2026-11-05"
     },
     {
-      "list_id": "404d3d31491d",
-      "employer": "LexisNexis Risk Solutions",
-      "title": "Tech Accelerate Graduate Program - Software Engineer I",
-      "kind": "new_grad",
-      "field": "Software",
-      "locations": [
-        "Alpharetta, GA"
-      ],
-      "url": "https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836",
-      "first_seen": "2026-11-04"
-    },
-    {
       "list_id": "6b498f6d5005",
       "employer": "Commonwealth Fusion Systems",
       "title": "Intern - R&D Multiphysics Simulation Intern - Spring or Summer 2027",
@@ -9698,18 +9554,6 @@
         "Devens, MA"
       ],
       "url": "https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3",
-      "first_seen": "2026-10-31"
-    },
-    {
-      "list_id": "9c24bcb5c5a1",
-      "employer": "HP IQ",
-      "title": "Product Design Engineering Intern (Summer 2027)",
-      "kind": "internship",
-      "field": "Product",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "url": "https://job-boards.greenhouse.io/hpiq/jobs/6141235004",
       "first_seen": "2026-10-31"
     },
     {
@@ -10045,18 +9889,6 @@
       "first_seen": "2026-10-27"
     },
     {
-      "list_id": "354c0517a830",
-      "employer": "ID.me",
-      "title": "Summer Intern 2027 - Analytics Engineer Intern",
-      "kind": "internship",
-      "field": "Data and ML",
-      "locations": [
-        "Mountain View, CA"
-      ],
-      "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/8041991003",
-      "first_seen": "2026-10-27"
-    },
-    {
       "list_id": "668cc7872fc6",
       "employer": "Athene (Athene Careers)",
       "title": "Operations Analyst Intern",
@@ -10116,6 +9948,260 @@
       ],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-MBA-Intern---Corporate-Development_R172745",
       "first_seen": "2026-10-26"
+    }
+  ],
+  "closed": [
+    {
+      "list_id": "0a24a6c88c4b",
+      "employer": "Samsung",
+      "title": "5G vRAN Automation Intern",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "6555 Excellence Way, Plano, TX"
+      ],
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/XMLNAME-5G-vRAN-Automation-Intern_R122025",
+      "first_seen": "2026-11-24",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "20b527379b1d",
+      "employer": "Samsung",
+      "title": "Business Operations & Data Analytics Intern",
+      "kind": "internship",
+      "field": "Data and ML",
+      "locations": [
+        "6555 Excellence Way, Plano, TX"
+      ],
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Business-Operations---Data-Analytics-Intern_R122135",
+      "first_seen": "2026-11-20",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "294672367eda",
+      "employer": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+      "kind": "internship",
+      "field": "Data and ML",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
+      "first_seen": "2026-12-16",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "354c0517a830",
+      "employer": "ID.me",
+      "title": "Summer Intern 2027 - Analytics Engineer Intern",
+      "kind": "internship",
+      "field": "Data and ML",
+      "locations": [
+        "Mountain View, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/8041991003",
+      "first_seen": "2026-10-27",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "404d3d31491d",
+      "employer": "LexisNexis Risk Solutions",
+      "title": "Tech Accelerate Graduate Program - Software Engineer I",
+      "kind": "new_grad",
+      "field": "Software",
+      "locations": [
+        "Alpharetta, GA"
+      ],
+      "url": "https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836",
+      "first_seen": "2026-11-04",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "50a8226ee4e9",
+      "employer": "Scout AI",
+      "title": "AI Engineer Intern - Fury Team (Summer 2027)",
+      "kind": "internship",
+      "field": "Data and ML",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "url": "https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99",
+      "first_seen": "2026-11-26",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "55b790e493e6",
+      "employer": "Intel",
+      "title": "Facilities Technician Intern",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "US, Arizona, Phoenix"
+      ],
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Facilities-Technician-Intern_JR0289975",
+      "first_seen": "2026-12-17",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "5a0a4abe7402",
+      "employer": "Motorola",
+      "title": "Communications Systems Engineering Intern (2027 Internship) - In Office",
+      "kind": "internship",
+      "field": "Software",
+      "locations": [
+        "Allen, TX (TX139)"
+      ],
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Communications-Systems-Engineering-Intern--2027-Internship----In-Office_R70065",
+      "first_seen": "2026-12-16",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "745e908453a5",
+      "employer": "General Dynamics Information Technology",
+      "title": "JMSC-P Boundary Enclave Administrator Intern",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "USA HI Schofield"
+      ],
+      "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-HI-Schofield/JMSC-P-Boundary-Enclave-Administrator-Intern_RQ231969-2",
+      "first_seen": "2026-11-16",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "7ff8854d729e",
+      "employer": "Samsung",
+      "title": "Technical Product Management Intern ( D2C Shopping Experiences (Mobile & Consumer Electronics)",
+      "kind": "internship",
+      "field": "Product",
+      "locations": [
+        "645 Clyde Avenue, Mountain View, CA"
+      ],
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Technical-Product-Management-Intern---D2C-Shopping-Experiences--Mobile---Consumer-Electronics-_R122020",
+      "first_seen": "2026-11-17",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "8979fe8499da",
+      "employer": "BorgWarner Inc.",
+      "title": "Quality Intern",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "Auburn Hills - Michigan - USA"
+      ],
+      "url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Quality-Intern_R2026-4719",
+      "first_seen": "2026-12-11",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "8cd126e36310",
+      "employer": "Amerivet",
+      "title": "Associate Veterinarian | New Graduates Welcome | Build Your Clinical Confidence",
+      "kind": "new_grad",
+      "field": "Other",
+      "locations": [
+        "Fayetteville, NC"
+      ],
+      "url": "https://amerivet.wd5.myworkdayjobs.com/Amerivet/job/Fayetteville-NC/Associate-Veterinarian---New-Graduates-Welcome---Build-Your-Clinical-Confidence_JR109907",
+      "first_seen": "2026-12-01",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "99bd08986a76",
+      "employer": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency",
+      "kind": "internship",
+      "field": "Data and ML",
+      "locations": [
+        "Mountain View, CA"
+      ],
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8287385",
+      "first_seen": "2026-12-16",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "9c24bcb5c5a1",
+      "employer": "HP IQ",
+      "title": "Product Design Engineering Intern (Summer 2027)",
+      "kind": "internship",
+      "field": "Product",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "url": "https://job-boards.greenhouse.io/hpiq/jobs/6141235004",
+      "first_seen": "2026-10-31",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "9f9268d251b6",
+      "employer": "Samsung",
+      "title": "Product Management Tools and Automation Intern",
+      "kind": "internship",
+      "field": "Product",
+      "locations": [
+        "6555 Excellence Way, Plano, TX"
+      ],
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Product-Management-Tools-and-Automation-Intern_R122022",
+      "first_seen": "2026-11-21",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "b171a41442ac",
+      "employer": "Samsung",
+      "title": "Data Engineer Intern",
+      "kind": "internship",
+      "field": "Data and ML",
+      "locations": [
+        "6555 Excellence Way, Plano, TX"
+      ],
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374",
+      "first_seen": "2026-11-24",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "cbf5e14abf1a",
+      "employer": "Samsung",
+      "title": "Software Development Engineer - Intern",
+      "kind": "internship",
+      "field": "Software",
+      "locations": [
+        "645 Clyde Avenue, Mountain View, CA"
+      ],
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018",
+      "first_seen": "2026-11-24",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "cf5e2e61403f",
+      "employer": "Intel",
+      "title": "AI/LLM Engineering PhD Intern",
+      "kind": "internship",
+      "field": "Data and ML",
+      "locations": [
+        "US, Oregon, Hillsboro"
+      ],
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233",
+      "first_seen": "2026-12-17",
+      "missed": 1,
+      "closed_on": "2026-12-23"
     },
     {
       "list_id": "d6ca834341be",
@@ -10127,10 +10213,52 @@
         "Columbus, Ohio"
       ],
       "url": "https://boards.greenhouse.io/pathrobotics/jobs/8911569002?gh_jid=8911569002",
-      "first_seen": "2026-10-25"
-    }
-  ],
-  "closed": [
+      "first_seen": "2026-10-25",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "d7bce3e9f350",
+      "employer": "Anduril",
+      "title": "2027 New Grad Low Observables Engineer",
+      "kind": "new_grad",
+      "field": "Software",
+      "locations": [
+        "Costa Mesa, California"
+      ],
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269789007?gh_jid=5269789007",
+      "first_seen": "2026-12-12",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "ef3e5c071385",
+      "employer": "Samsung",
+      "title": "2027 SARC/ACL R&D Internship Program - Multiple Engineering Teams",
+      "kind": "internship",
+      "field": "Software",
+      "locations": [
+        "Austin, TX"
+      ],
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/XMLNAME-2027-SARC-ACL-R-D-Internship-Program---Multiple-Engineering-Teams_R122278-1",
+      "first_seen": "2026-11-17",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
+    {
+      "list_id": "f7ff7bf08307",
+      "employer": "Samsung",
+      "title": "RAN System Performance Intern",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "6555 Excellence Way, Plano, TX"
+      ],
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/RAN-System-Performance-Intern_R122138",
+      "first_seen": "2026-11-17",
+      "missed": 1,
+      "closed_on": "2026-12-23"
+    },
     {
       "list_id": "004258ecd08c",
       "employer": "Waymo",
@@ -10646,20 +10774,6 @@
       ],
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8306779",
       "first_seen": "2026-12-16",
-      "missed": 1,
-      "closed_on": "2026-12-22"
-    },
-    {
-      "list_id": "f746eebfe9f2",
-      "employer": "Tencent",
-      "title": "Mechanical Engineering Intern",
-      "kind": "internship",
-      "field": "Hardware",
-      "locations": [
-        "US-Washington-Bellevue"
-      ],
-      "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/Mechanical-Engineering-Intern_R108380-1",
-      "first_seen": "2026-11-20",
       "missed": 1,
       "closed_on": "2026-12-22"
     },
@@ -13017,20 +13131,6 @@
       ],
       "url": "https://jobs.ashbyhq.com/amplify/57fd7a69-c4d7-49c1-83e8-27414ab7f853",
       "first_seen": "2026-12-04",
-      "missed": 1,
-      "closed_on": "2026-12-18"
-    },
-    {
-      "list_id": "89c5c81a0e87",
-      "employer": "RTX",
-      "title": "Electrical Engineer Intern (Summer 2027)(Onsite)",
-      "kind": "internship",
-      "field": "Hardware",
-      "locations": [
-        "BURNSVILLE-WEST ~ 14300 Judicial Rd ~ WEST BLDG, MN"
-      ],
-      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MN-BURNSVILLE-WEST--14300-Judicial-Rd--WEST-BLDG/Electrical-Engineer-Intern--Summer-2027--Onsite-_01865484-1",
-      "first_seen": "2026-12-14",
       "missed": 1,
       "closed_on": "2026-12-18"
     },
@@ -15972,7 +16072,9 @@
       "first_seen": "2026-11-02",
       "missed": 1,
       "closed_on": "2026-12-17"
-    },
+    }
+  ],
+  "archive": [
     {
       "list_id": "00767094dd47",
       "employer": "Inversion Space",
@@ -16969,9 +17071,7 @@
       "first_seen": "2026-10-15",
       "missed": 1,
       "closed_on": "2026-12-15"
-    }
-  ],
-  "archive": [
+    },
     {
       "list_id": "0765673cd3d0",
       "employer": "Robinhood",
