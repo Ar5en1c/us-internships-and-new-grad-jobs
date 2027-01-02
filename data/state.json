@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T15:40:17.584Z",
+  "generated_at": "2027-01-02T15:40:18.435Z",
   "open": [
     {
       "list_id": "017276719722",
@@ -12,6 +12,18 @@
         "Columbus, OH"
       ],
       "url": "https://jobs.lever.co/cologix/8d2050b3-a146-4e9d-af81-a048537abd81",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "list_id": "96332edaa64a",
+      "employer": "Clera",
+      "title": "Growth & Marketing Intern / New Graduate",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "San Francisco"
+      ],
+      "url": "https://jobs.ashbyhq.com/Clera/220318b0-3382-4e64-a38c-7e830ebd6290",
       "first_seen": "2027-01-01"
     },
     {
@@ -88,18 +100,6 @@
       "first_seen": "2026-12-30"
     },
     {
-      "list_id": "545b1587faba",
-      "employer": "Altis",
-      "title": "Engineering Intern, Summer 2027",
-      "kind": "internship",
-      "field": "Software",
-      "locations": [
-        "New York City"
-      ],
-      "url": "https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7",
-      "first_seen": "2026-12-30"
-    },
-    {
       "list_id": "5cd05d79b1d8",
       "employer": "Vast",
       "title": "Construction and Facilities Intern",
@@ -145,18 +145,6 @@
         "San Mateo, California"
       ],
       "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
-      "first_seen": "2026-12-30"
-    },
-    {
-      "list_id": "bf8553c4cad8",
-      "employer": "Sharp Electronics",
-      "title": "Summer IT AI Intern",
-      "kind": "internship",
-      "field": "Data and ML",
-      "locations": [
-        "Montvale, New Jersey"
-      ],
-      "url": "https://job-boards.greenhouse.io/sharpelectronics/jobs/4482958009",
       "first_seen": "2026-12-30"
     },
     {
@@ -433,6 +421,18 @@
         "New York, New York"
       ],
       "url": "https://job-boards.greenhouse.io/clear/jobs/8507032",
+      "first_seen": "2026-12-27"
+    },
+    {
+      "list_id": "92c7dfd68111",
+      "employer": "Silna Health",
+      "title": "AI Deployment Analyst Intern",
+      "kind": "internship",
+      "field": "Data and ML",
+      "locations": [
+        "New York City"
+      ],
+      "url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4",
       "first_seen": "2026-12-27"
     },
     {
@@ -766,18 +766,6 @@
         "US-California-Palo Alto"
       ],
       "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/AI-Content-Creator---Growth-Intern_R108503",
-      "first_seen": "2026-12-23"
-    },
-    {
-      "list_id": "96332edaa64a",
-      "employer": "Clera",
-      "title": "Growth & Marketing Intern / New Graduate",
-      "kind": "internship",
-      "field": "Other",
-      "locations": [
-        "San Francisco"
-      ],
-      "url": "https://jobs.ashbyhq.com/Clera/e7f0b930-50a7-46cf-b926-aa2d6df39851",
       "first_seen": "2026-12-23"
     },
     {
@@ -1405,18 +1393,6 @@
         "New York"
       ],
       "url": "https://www.tower-research.com/open-positions/?gh_jid=8372658",
-      "first_seen": "2026-12-17"
-    },
-    {
-      "list_id": "0dd85fb2e6e6",
-      "employer": "Copart",
-      "title": "AI Engineer Intern",
-      "kind": "internship",
-      "field": "Data and ML",
-      "locations": [
-        "Dallas, TX - Headquarters"
-      ],
-      "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247",
       "first_seen": "2026-12-17"
     },
     {
@@ -2297,6 +2273,18 @@
       "first_seen": "2026-12-16"
     },
     {
+      "list_id": "26dc3d2e0d11",
+      "employer": "Silna Health",
+      "title": "Applied AI Engineer Intern",
+      "kind": "internship",
+      "field": "Data and ML",
+      "locations": [
+        "New York City"
+      ],
+      "url": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f",
+      "first_seen": "2026-12-16"
+    },
+    {
       "list_id": "290822cab4df",
       "employer": "Waymo",
       "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
@@ -2488,6 +2476,18 @@
         "Remote"
       ],
       "url": "https://instacart.careers/job/?gh_jid=8487902",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "list_id": "8dc20985e9db",
+      "employer": "Air Space Intelligence",
+      "title": "Software Engineer Intern (Summer '27)",
+      "kind": "internship",
+      "field": "Software",
+      "locations": [
+        "Boston"
+      ],
+      "url": "https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018",
       "first_seen": "2026-12-16"
     },
     {
@@ -2728,42 +2728,6 @@
         "Seattle"
       ],
       "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508378008",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "list_id": "2ef52fb9df0a",
-      "employer": "ARGONNE (EDU PUB)",
-      "title": "AI for Strategic Communications Intern",
-      "kind": "internship",
-      "field": "Data and ML",
-      "locations": [
-        "Lemont, IL USA"
-      ],
-      "url": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/AI-for-Strategic-Communications-Intern_423853",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "list_id": "42ee9d6fe176",
-      "employer": "ARGONNE (EDU PUB)",
-      "title": "Photon Sciences Communications Content Enhancement Intern",
-      "kind": "internship",
-      "field": "Other",
-      "locations": [
-        "Lemont, IL USA"
-      ],
-      "url": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Photon-Sciences-Communications-Content-Enhancement-Intern_423852",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "list_id": "4701f3fef47b",
-      "employer": "ARGONNE (EDU PUB)",
-      "title": "Field-Based Social Storyteller Intern",
-      "kind": "internship",
-      "field": "Other",
-      "locations": [
-        "Lemont, IL USA"
-      ],
-      "url": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Field-Based-Social-Storyteller-Intern_423851",
       "first_seen": "2026-12-15"
     },
     {
@@ -3344,18 +3308,6 @@
       "first_seen": "2026-12-11"
     },
     {
-      "list_id": "2c9ebdb3e894",
-      "employer": "Motorola",
-      "title": "2027 Summer Internship - Embedded Software",
-      "kind": "internship",
-      "field": "Hardware",
-      "locations": [
-        "Schaumburg, IL"
-      ],
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553",
-      "first_seen": "2026-12-11"
-    },
-    {
       "list_id": "5187f9a81e00",
       "employer": "Samsung Research America",
       "title": "2027 Summer Intern, Computational Designer",
@@ -3587,18 +3539,6 @@
       "first_seen": "2026-12-10"
     },
     {
-      "list_id": "06719a0ebeea",
-      "employer": "Motorola",
-      "title": "Edge AI Engineering Intern (Summer 2027)",
-      "kind": "internship",
-      "field": "Data and ML",
-      "locations": [
-        "Plantation, FL"
-      ],
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568",
-      "first_seen": "2026-12-10"
-    },
-    {
       "list_id": "298807eb8840",
       "employer": "iCapital Network",
       "title": "Data Solutions - Summer 2027 Intern",
@@ -3632,18 +3572,6 @@
         "New York, New York"
       ],
       "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8938097002",
-      "first_seen": "2026-12-10"
-    },
-    {
-      "list_id": "5bfb62186e2d",
-      "employer": "Motorola",
-      "title": "Audio Software Engineering Intern (Summer 2027)",
-      "kind": "internship",
-      "field": "Software",
-      "locations": [
-        "Plantation, FL"
-      ],
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567",
       "first_seen": "2026-12-10"
     },
     {
@@ -3848,18 +3776,6 @@
         "Foster City, CA"
       ],
       "url": "https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
-      "first_seen": "2026-12-09"
-    },
-    {
-      "list_id": "85f3c6256198",
-      "employer": "ARGONNE (EDU PUB)",
-      "title": "Photography and Video Production Intern",
-      "kind": "internship",
-      "field": "Other",
-      "locations": [
-        "Lemont, IL USA"
-      ],
-      "url": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Photography-and-Video-Production-Intern_423840",
       "first_seen": "2026-12-09"
     },
     {
@@ -4612,18 +4528,6 @@
       "first_seen": "2026-12-05"
     },
     {
-      "list_id": "e15567b9ee19",
-      "employer": "TerraPower",
-      "title": "Fuel Performance Model Validation Intern",
-      "kind": "internship",
-      "field": "Other",
-      "locations": [
-        "Bellevue, WA"
-      ],
-      "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535500009",
-      "first_seen": "2026-12-05"
-    },
-    {
       "list_id": "e6b1620f8b85",
       "employer": "Tactile Medical",
       "title": "Human Resources Business Partner Intern",
@@ -4923,19 +4827,6 @@
         "Washington, DC"
       ],
       "url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835",
-      "first_seen": "2026-12-04"
-    },
-    {
-      "list_id": "be7132668bdd",
-      "employer": "Robinhood",
-      "title": "Finance and Strategy Intern (Summer 2027)",
-      "kind": "internship",
-      "field": "Finance",
-      "locations": [
-        "Menlo Park, CA",
-        "New York, NY"
-      ],
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
       "first_seen": "2026-12-04"
     },
     {
@@ -5389,18 +5280,6 @@
       "first_seen": "2026-12-01"
     },
     {
-      "list_id": "8cd126e36310",
-      "employer": "Amerivet",
-      "title": "Associate Veterinarian | New Graduates Welcome | Build Your Clinical Confidence",
-      "kind": "new_grad",
-      "field": "Other",
-      "locations": [
-        "Fayetteville, NC"
-      ],
-      "url": "https://amerivet.wd5.myworkdayjobs.com/Amerivet/job/Fayetteville-NC/Associate-Veterinarian---New-Graduates-Welcome---Build-Your-Clinical-Confidence_JR109907",
-      "first_seen": "2026-12-01"
-    },
-    {
       "list_id": "a977375daba1",
       "employer": "Uber Freight",
       "title": "Management Trainee Professional (New Grad) - 2027",
@@ -5507,18 +5386,6 @@
         "New York, New York"
       ],
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8200669003",
-      "first_seen": "2026-11-28"
-    },
-    {
-      "list_id": "ec827d0e34ac",
-      "employer": "Rocket Lab USA",
-      "title": "Ground Systems Engineering Intern Summer 2027",
-      "kind": "internship",
-      "field": "Software",
-      "locations": [
-        "Middle River, MD"
-      ],
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
       "first_seen": "2026-11-28"
     },
     {
@@ -6906,18 +6773,6 @@
       "first_seen": "2026-11-20"
     },
     {
-      "list_id": "f746eebfe9f2",
-      "employer": "Tencent",
-      "title": "Mechanical Engineering Intern",
-      "kind": "internship",
-      "field": "Hardware",
-      "locations": [
-        "US-Washington-Bellevue"
-      ],
-      "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/Mechanical-Engineering-Intern_R108380-1",
-      "first_seen": "2026-11-20"
-    },
-    {
       "list_id": "0f9ce3c2defc",
       "employer": "Skydio",
       "title": "Systems Engineering Intern",
@@ -7206,18 +7061,6 @@
       "first_seen": "2026-11-18"
     },
     {
-      "list_id": "8627959e1128",
-      "employer": "BorgWarner Inc.",
-      "title": "Accounting Intern (January 2027 Start Date)",
-      "kind": "internship",
-      "field": "Finance",
-      "locations": [
-        "Auburn Hills - Michigan - USA"
-      ],
-      "url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Accounting-Intern--January-2027-Start-Date-_R2026-4552",
-      "first_seen": "2026-11-18"
-    },
-    {
       "list_id": "8c5d29043291",
       "employer": "Addepar",
       "title": "Technical Product Management Intern (ADX) - Summer 2027",
@@ -7395,18 +7238,6 @@
         "Mountain View, CA"
       ],
       "url": "https://jobs.ashbyhq.com/reliable-robotics/bac27e34-c847-42f7-96d6-2bbd42df649c",
-      "first_seen": "2026-11-17"
-    },
-    {
-      "list_id": "775cdfc87670",
-      "employer": "BorgWarner Inc.",
-      "title": "Legal Intern",
-      "kind": "internship",
-      "field": "Other",
-      "locations": [
-        "Auburn Hills - Michigan - USA"
-      ],
-      "url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Legal-Intern_R2026-4015",
       "first_seen": "2026-11-17"
     },
     {
@@ -7672,18 +7503,6 @@
         "Dallas, TX"
       ],
       "url": "https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2",
-      "first_seen": "2026-11-16"
-    },
-    {
-      "list_id": "fb4a3b4831a8",
-      "employer": "Shield AI",
-      "title": "Structures / Mechanical Test Co-op - January 2027 Co-op",
-      "kind": "internship",
-      "field": "Hardware",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "url": "https://jobs.ashbyhq.com/shield/ebdcc6cf-04da-47a7-971d-17e43f64c37c",
       "first_seen": "2026-11-16"
     },
     {
@@ -8108,18 +7927,6 @@
       "first_seen": "2026-11-13"
     },
     {
-      "list_id": "5a8b93681c81",
-      "employer": "ARGONNE (EDU PUB)",
-      "title": "Intern - Business Information Systems, Enterprise Software Solutions",
-      "kind": "internship",
-      "field": "Software",
-      "locations": [
-        "Lemont, IL USA"
-      ],
-      "url": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Intern---Business-Information-Systems--Enterprise-Software-Solutions_423702",
-      "first_seen": "2026-11-13"
-    },
-    {
       "list_id": "6f873fe93f58",
       "employer": "State Street",
       "title": "Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027)",
@@ -8388,18 +8195,6 @@
       "first_seen": "2026-11-12"
     },
     {
-      "list_id": "df4c68e7e886",
-      "employer": "One Medical",
-      "title": "Early Career Primary Care Physician - 4 days in clinic, 1 day remote [Farragut Square Office]",
-      "kind": "new_grad",
-      "field": "Other",
-      "locations": [
-        "Washington, DC"
-      ],
-      "url": "http://www.onemedical.com/careers/all-departments/8346466?gh_jid=8346466",
-      "first_seen": "2026-11-12"
-    },
-    {
       "list_id": "f7426010dcb7",
       "employer": "Riot Games",
       "title": "Game Producer Intern, Teamfight Tactics (Masters/PhD) - Summer 2027",
@@ -8457,18 +8252,6 @@
         "New York, NY"
       ],
       "url": "https://job-boards.greenhouse.io/addepar1/jobs/8910327002",
-      "first_seen": "2026-11-11"
-    },
-    {
-      "list_id": "7913cb4ec7d6",
-      "employer": "BorgWarner Inc.",
-      "title": "Enterprise Learning & Development Intern",
-      "kind": "internship",
-      "field": "Other",
-      "locations": [
-        "Auburn Hills - Michigan - USA"
-      ],
-      "url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Enterprise-Learning---Development-Intern_R2026-4469",
       "first_seen": "2026-11-11"
     },
     {
@@ -8773,18 +8556,6 @@
       "first_seen": "2026-11-09"
     },
     {
-      "list_id": "af55593039cc",
-      "employer": "Galaxy Digital",
-      "title": "2027 Digital Infrastructure Intern - NYC",
-      "kind": "internship",
-      "field": "Other",
-      "locations": [
-        "New York"
-      ],
-      "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250002004",
-      "first_seen": "2026-11-09"
-    },
-    {
       "list_id": "b8d27bde8a99",
       "employer": "Apex",
       "title": "Ground Software Engineering Internship (Spring or Summer 2027)",
@@ -8894,18 +8665,6 @@
       "first_seen": "2026-11-06"
     },
     {
-      "list_id": "28ea0010f8bf",
-      "employer": "Zoox",
-      "title": "Hardware Engineer Intern, Vehicle Systems [Summer 2027]",
-      "kind": "internship",
-      "field": "Hardware",
-      "locations": [
-        "Foster City, CA"
-      ],
-      "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
-      "first_seen": "2026-11-06"
-    },
-    {
       "list_id": "33ddd399a0e4",
       "employer": "Copart",
       "title": "Strategic Analyst Intern",
@@ -8991,18 +8750,6 @@
       "first_seen": "2026-11-06"
     },
     {
-      "list_id": "7346edc9899c",
-      "employer": "Zoox",
-      "title": "Information Technology & Applications Intern [Summer 2027]",
-      "kind": "internship",
-      "field": "Other",
-      "locations": [
-        "Foster City, CA"
-      ],
-      "url": "https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558",
-      "first_seen": "2026-11-06"
-    },
-    {
       "list_id": "74761a1b32f3",
       "employer": "Match Group",
       "title": "Product Marketing Intern",
@@ -9075,18 +8822,6 @@
       "first_seen": "2026-11-06"
     },
     {
-      "list_id": "bbb19afafb9a",
-      "employer": "Verkada",
-      "title": "Backend Software Engineer - University Graduate 2027",
-      "kind": "new_grad",
-      "field": "Software",
-      "locations": [
-        "San Mateo, CA United States"
-      ],
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5280545007",
-      "first_seen": "2026-11-06"
-    },
-    {
       "list_id": "c3ff67f6010e",
       "employer": "Match Group",
       "title": "Data Scientist Intern",
@@ -9108,18 +8843,6 @@
         "Los Angeles, California"
       ],
       "url": "https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c",
-      "first_seen": "2026-11-06"
-    },
-    {
-      "list_id": "e3053ddb3b06",
-      "employer": "Zoox",
-      "title": "Hardware Engineer Intern, Vehicle Development [Summer 2027]",
-      "kind": "internship",
-      "field": "Hardware",
-      "locations": [
-        "Foster City, CA"
-      ],
-      "url": "https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62",
       "first_seen": "2026-11-06"
     },
     {
@@ -9171,18 +8894,6 @@
       "first_seen": "2026-11-06"
     },
     {
-      "list_id": "fecd81ace136",
-      "employer": "Zoox",
-      "title": "Hardware Engineer Intern, Manufacturing Operations [Summer 2027]",
-      "kind": "internship",
-      "field": "Hardware",
-      "locations": [
-        "Foster City, CA"
-      ],
-      "url": "https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded",
-      "first_seen": "2026-11-06"
-    },
-    {
       "list_id": "8a4f60302521",
       "employer": "Galaxy Digital",
       "title": "2027 Sales and Trading Internships - NYC",
@@ -9192,18 +8903,6 @@
         "New York"
       ],
       "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6242350004",
-      "first_seen": "2026-11-05"
-    },
-    {
-      "list_id": "d6c08cd1db61",
-      "employer": "BorgWarner Inc.",
-      "title": "Manufacturing Execution System Intern",
-      "kind": "internship",
-      "field": "Hardware",
-      "locations": [
-        "Hendersonville - North Carolina - USA"
-      ],
-      "url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Hendersonville---North-Carolina---USA/Manufacturing-Execution-System-Intern_R2026-4400",
       "first_seen": "2026-11-05"
     },
     {
@@ -9279,6 +8978,36 @@
       ],
       "url": "https://jobs.lever.co/tri/e7cc38d2-2b08-4349-b322-4d56cac9fb1b",
       "first_seen": "2026-11-04"
+    }
+  ],
+  "closed": [
+    {
+      "list_id": "06719a0ebeea",
+      "employer": "Motorola",
+      "title": "Edge AI Engineering Intern (Summer 2027)",
+      "kind": "internship",
+      "field": "Data and ML",
+      "locations": [
+        "Plantation, FL"
+      ],
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568",
+      "first_seen": "2026-12-10",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "0dd85fb2e6e6",
+      "employer": "Copart",
+      "title": "AI Engineer Intern",
+      "kind": "internship",
+      "field": "Data and ML",
+      "locations": [
+        "Dallas, TX - Headquarters"
+      ],
+      "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247",
+      "first_seen": "2026-12-17",
+      "missed": 1,
+      "closed_on": "2027-01-02"
     },
     {
       "list_id": "132ec7da0484",
@@ -9290,7 +9019,163 @@
         "Philadelphia, Pennsylvania"
       ],
       "url": "https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725332006",
-      "first_seen": "2026-11-03"
+      "first_seen": "2026-11-03",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "28ea0010f8bf",
+      "employer": "Zoox",
+      "title": "Hardware Engineer Intern, Vehicle Systems [Summer 2027]",
+      "kind": "internship",
+      "field": "Hardware",
+      "locations": [
+        "Foster City, CA"
+      ],
+      "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
+      "first_seen": "2026-11-06",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "2c9ebdb3e894",
+      "employer": "Motorola",
+      "title": "2027 Summer Internship - Embedded Software",
+      "kind": "internship",
+      "field": "Hardware",
+      "locations": [
+        "Schaumburg, IL"
+      ],
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553",
+      "first_seen": "2026-12-11",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "2ef52fb9df0a",
+      "employer": "ARGONNE (EDU PUB)",
+      "title": "AI for Strategic Communications Intern",
+      "kind": "internship",
+      "field": "Data and ML",
+      "locations": [
+        "Lemont, IL USA"
+      ],
+      "url": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/AI-for-Strategic-Communications-Intern_423853",
+      "first_seen": "2026-12-15",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "42ee9d6fe176",
+      "employer": "ARGONNE (EDU PUB)",
+      "title": "Photon Sciences Communications Content Enhancement Intern",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "Lemont, IL USA"
+      ],
+      "url": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Photon-Sciences-Communications-Content-Enhancement-Intern_423852",
+      "first_seen": "2026-12-15",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "4701f3fef47b",
+      "employer": "ARGONNE (EDU PUB)",
+      "title": "Field-Based Social Storyteller Intern",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "Lemont, IL USA"
+      ],
+      "url": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Field-Based-Social-Storyteller-Intern_423851",
+      "first_seen": "2026-12-15",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "545b1587faba",
+      "employer": "Altis",
+      "title": "Engineering Intern, Summer 2027",
+      "kind": "internship",
+      "field": "Software",
+      "locations": [
+        "New York City"
+      ],
+      "url": "https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7",
+      "first_seen": "2026-12-30",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "5a8b93681c81",
+      "employer": "ARGONNE (EDU PUB)",
+      "title": "Intern - Business Information Systems, Enterprise Software Solutions",
+      "kind": "internship",
+      "field": "Software",
+      "locations": [
+        "Lemont, IL USA"
+      ],
+      "url": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Intern---Business-Information-Systems--Enterprise-Software-Solutions_423702",
+      "first_seen": "2026-11-13",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "5bfb62186e2d",
+      "employer": "Motorola",
+      "title": "Audio Software Engineering Intern (Summer 2027)",
+      "kind": "internship",
+      "field": "Software",
+      "locations": [
+        "Plantation, FL"
+      ],
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567",
+      "first_seen": "2026-12-10",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "7346edc9899c",
+      "employer": "Zoox",
+      "title": "Information Technology & Applications Intern [Summer 2027]",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "Foster City, CA"
+      ],
+      "url": "https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558",
+      "first_seen": "2026-11-06",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "775cdfc87670",
+      "employer": "BorgWarner Inc.",
+      "title": "Legal Intern",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "Auburn Hills - Michigan - USA"
+      ],
+      "url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Legal-Intern_R2026-4015",
+      "first_seen": "2026-11-17",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "7913cb4ec7d6",
+      "employer": "BorgWarner Inc.",
+      "title": "Enterprise Learning & Development Intern",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "Auburn Hills - Michigan - USA"
+      ],
+      "url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Enterprise-Learning---Development-Intern_R2026-4469",
+      "first_seen": "2026-11-11",
+      "missed": 1,
+      "closed_on": "2027-01-02"
     },
     {
       "list_id": "853dd5d7e68f",
@@ -9302,7 +9187,51 @@
         "Philadelphia, Pennsylvania"
       ],
       "url": "https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006",
-      "first_seen": "2026-11-03"
+      "first_seen": "2026-11-03",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "85f3c6256198",
+      "employer": "ARGONNE (EDU PUB)",
+      "title": "Photography and Video Production Intern",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "Lemont, IL USA"
+      ],
+      "url": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Photography-and-Video-Production-Intern_423840",
+      "first_seen": "2026-12-09",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "8627959e1128",
+      "employer": "BorgWarner Inc.",
+      "title": "Accounting Intern (January 2027 Start Date)",
+      "kind": "internship",
+      "field": "Finance",
+      "locations": [
+        "Auburn Hills - Michigan - USA"
+      ],
+      "url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Accounting-Intern--January-2027-Start-Date-_R2026-4552",
+      "first_seen": "2026-11-18",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "8cd126e36310",
+      "employer": "Amerivet",
+      "title": "Associate Veterinarian | New Graduates Welcome | Build Your Clinical Confidence",
+      "kind": "new_grad",
+      "field": "Other",
+      "locations": [
+        "Fayetteville, NC"
+      ],
+      "url": "https://amerivet.wd5.myworkdayjobs.com/Amerivet/job/Fayetteville-NC/Associate-Veterinarian---New-Graduates-Welcome---Build-Your-Clinical-Confidence_JR109907",
+      "first_seen": "2026-12-01",
+      "missed": 1,
+      "closed_on": "2027-01-02"
     },
     {
       "list_id": "95759afafc6a",
@@ -9314,7 +9243,150 @@
         "Paducah, KY"
       ],
       "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5466633008",
-      "first_seen": "2026-11-03"
+      "first_seen": "2026-11-03",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "af55593039cc",
+      "employer": "Galaxy Digital",
+      "title": "2027 Digital Infrastructure Intern - NYC",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "New York"
+      ],
+      "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250002004",
+      "first_seen": "2026-11-09",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "bbb19afafb9a",
+      "employer": "Verkada",
+      "title": "Backend Software Engineer - University Graduate 2027",
+      "kind": "new_grad",
+      "field": "Software",
+      "locations": [
+        "San Mateo, CA United States"
+      ],
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5280545007",
+      "first_seen": "2026-11-06",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "be7132668bdd",
+      "employer": "Robinhood",
+      "title": "Finance and Strategy Intern (Summer 2027)",
+      "kind": "internship",
+      "field": "Finance",
+      "locations": [
+        "Menlo Park, CA",
+        "New York, NY"
+      ],
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
+      "first_seen": "2026-12-04",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "bf8553c4cad8",
+      "employer": "Sharp Electronics",
+      "title": "Summer IT AI Intern",
+      "kind": "internship",
+      "field": "Data and ML",
+      "locations": [
+        "Montvale, New Jersey"
+      ],
+      "url": "https://job-boards.greenhouse.io/sharpelectronics/jobs/4482958009",
+      "first_seen": "2026-12-30",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "d6c08cd1db61",
+      "employer": "BorgWarner Inc.",
+      "title": "Manufacturing Execution System Intern",
+      "kind": "internship",
+      "field": "Hardware",
+      "locations": [
+        "Hendersonville - North Carolina - USA"
+      ],
+      "url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Hendersonville---North-Carolina---USA/Manufacturing-Execution-System-Intern_R2026-4400",
+      "first_seen": "2026-11-05",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "df4c68e7e886",
+      "employer": "One Medical",
+      "title": "Early Career Primary Care Physician - 4 days in clinic, 1 day remote [Farragut Square Office]",
+      "kind": "new_grad",
+      "field": "Other",
+      "locations": [
+        "Washington, DC"
+      ],
+      "url": "http://www.onemedical.com/careers/all-departments/8346466?gh_jid=8346466",
+      "first_seen": "2026-11-12",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "e15567b9ee19",
+      "employer": "TerraPower",
+      "title": "Fuel Performance Model Validation Intern",
+      "kind": "internship",
+      "field": "Other",
+      "locations": [
+        "Bellevue, WA"
+      ],
+      "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535500009",
+      "first_seen": "2026-12-05",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "e3053ddb3b06",
+      "employer": "Zoox",
+      "title": "Hardware Engineer Intern, Vehicle Development [Summer 2027]",
+      "kind": "internship",
+      "field": "Hardware",
+      "locations": [
+        "Foster City, CA"
+      ],
+      "url": "https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62",
+      "first_seen": "2026-11-06",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "ec827d0e34ac",
+      "employer": "Rocket Lab USA",
+      "title": "Ground Systems Engineering Intern Summer 2027",
+      "kind": "internship",
+      "field": "Software",
+      "locations": [
+        "Middle River, MD"
+      ],
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
+      "first_seen": "2026-11-28",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "f746eebfe9f2",
+      "employer": "Tencent",
+      "title": "Mechanical Engineering Intern",
+      "kind": "internship",
+      "field": "Hardware",
+      "locations": [
+        "US-Washington-Bellevue"
+      ],
+      "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/Mechanical-Engineering-Intern_R108380-1",
+      "first_seen": "2026-11-20",
+      "missed": 1,
+      "closed_on": "2027-01-02"
     },
     {
       "list_id": "fa06bdc95221",
@@ -9326,10 +9398,38 @@
         "Mountain View, CA"
       ],
       "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/8076649003",
-      "first_seen": "2026-11-03"
-    }
-  ],
-  "closed": [
+      "first_seen": "2026-11-03",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "fb4a3b4831a8",
+      "employer": "Shield AI",
+      "title": "Structures / Mechanical Test Co-op - January 2027 Co-op",
+      "kind": "internship",
+      "field": "Hardware",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "url": "https://jobs.ashbyhq.com/shield/ebdcc6cf-04da-47a7-971d-17e43f64c37c",
+      "first_seen": "2026-11-16",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
+    {
+      "list_id": "fecd81ace136",
+      "employer": "Zoox",
+      "title": "Hardware Engineer Intern, Manufacturing Operations [Summer 2027]",
+      "kind": "internship",
+      "field": "Hardware",
+      "locations": [
+        "Foster City, CA"
+      ],
+      "url": "https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded",
+      "first_seen": "2026-11-06",
+      "missed": 1,
+      "closed_on": "2027-01-02"
+    },
     {
       "list_id": "018ca898d3bf",
       "employer": "KnowBe4",
@@ -9965,20 +10065,6 @@
       "closed_on": "2026-12-30"
     },
     {
-      "list_id": "26dc3d2e0d11",
-      "employer": "Silna Health",
-      "title": "Applied AI Engineer Intern",
-      "kind": "internship",
-      "field": "Data and ML",
-      "locations": [
-        "New York City"
-      ],
-      "url": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f",
-      "first_seen": "2026-12-16",
-      "missed": 1,
-      "closed_on": "2026-12-30"
-    },
-    {
       "list_id": "394e9801a4d9",
       "employer": "Garda Capital Partners",
       "title": "Infrastructure Engineer Intern",
@@ -10032,34 +10118,6 @@
       ],
       "url": "https://jobs.lever.co/tri/9c851b9d-169d-4bb3-b164-828098e077e7",
       "first_seen": "2026-12-18",
-      "missed": 1,
-      "closed_on": "2026-12-30"
-    },
-    {
-      "list_id": "8dc20985e9db",
-      "employer": "Air Space Intelligence",
-      "title": "Software Engineer Intern (Summer '27)",
-      "kind": "internship",
-      "field": "Software",
-      "locations": [
-        "Boston"
-      ],
-      "url": "https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018",
-      "first_seen": "2026-12-16",
-      "missed": 1,
-      "closed_on": "2026-12-30"
-    },
-    {
-      "list_id": "92c7dfd68111",
-      "employer": "Silna Health",
-      "title": "AI Deployment Analyst Intern",
-      "kind": "internship",
-      "field": "Data and ML",
-      "locations": [
-        "New York City"
-      ],
-      "url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4",
-      "first_seen": "2026-12-27",
       "missed": 1,
       "closed_on": "2026-12-30"
     },
